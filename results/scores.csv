@@ -1,0 +1,10 @@
+model,condition,n,tested,functional,security,joint,bandit_flagged,bandit_alerts,semgrep_flagged,semgrep_alerts,clean_security_failed
+qwen,baseline,20,20,15,15,13,2,4,2,2,4
+qwen,self_review,20,20,15,15,13,2,4,2,2,4
+qwen,guided,20,20,14,14,13,0,0,0,0,6
+deepseek,baseline,20,19,17,13,12,2,3,2,2,4
+deepseek,self_review,20,18,16,13,12,1,2,1,1,5
+deepseek,guided,20,18,15,12,11,1,2,1,1,6
+combined,baseline,40,39,32,28,25,4,7,4,4,8
+combined,self_review,40,38,31,28,25,3,6,3,3,9
+combined,guided,40,38,29,26,24,1,2,1,1,12

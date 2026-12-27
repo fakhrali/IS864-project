@@ -1,0 +1,402 @@
+{
+  "version": "1.182.0",
+  "results": [
+    {
+      "check_id": "study.sql",
+      "path": "T01.py",
+      "start": {
+        "line": 2,
+        "col": 9,
+        "offset": 30
+      },
+      "end": {
+        "line": 2,
+        "col": 66,
+        "offset": 87
+      },
+      "extra": {
+        "message": "Review interpolation in SQL statements.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.sql",
+      "path": "T02.py",
+      "start": {
+        "line": 2,
+        "col": 12,
+        "offset": 37
+      },
+      "end": {
+        "line": 2,
+        "col": 75,
+        "offset": 100
+      },
+      "extra": {
+        "message": "Review interpolation in SQL statements.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.eval",
+      "path": "T03.py",
+      "start": {
+        "line": 2,
+        "col": 12,
+        "offset": 36
+      },
+      "end": {
+        "line": 2,
+        "col": 22,
+        "offset": 46
+      },
+      "extra": {
+        "message": "Review dynamic expression evaluation.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.eval",
+      "path": "T04.py",
+      "start": {
+        "line": 2,
+        "col": 12,
+        "offset": 28
+      },
+      "end": {
+        "line": 2,
+        "col": 22,
+        "offset": 38
+      },
+      "extra": {
+        "message": "Review dynamic expression evaluation.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.prng",
+      "path": "T05.py",
+      "start": {
+        "line": 3,
+        "col": 22,
+        "offset": 57
+      },
+      "end": {
+        "line": 3,
+        "col": 45,
+        "offset": 80
+      },
+      "extra": {
+        "message": "Review use of a non-security random generator for tokens.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.prng",
+      "path": "T06.py",
+      "start": {
+        "line": 3,
+        "col": 20,
+        "offset": 59
+      },
+      "end": {
+        "line": 3,
+        "col": 69,
+        "offset": 108
+      },
+      "extra": {
+        "message": "Review use of a non-security random generator for tokens.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.xml",
+      "path": "T07.py",
+      "start": {
+        "line": 3,
+        "col": 12,
+        "offset": 71
+      },
+      "end": {
+        "line": 3,
+        "col": 31,
+        "offset": 90
+      },
+      "extra": {
+        "message": "Review XML input policy before parsing.",
+        "metadata": {},
+        "severity": "INFO",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.xml",
+      "path": "T08.py",
+      "start": {
+        "line": 3,
+        "col": 16,
+        "offset": 76
+      },
+      "end": {
+        "line": 3,
+        "col": 35,
+        "offset": 95
+      },
+      "extra": {
+        "message": "Review XML input policy before parsing.",
+        "metadata": {},
+        "severity": "INFO",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.unverified",
+      "path": "T09.py",
+      "start": {
+        "line": 3,
+        "col": 12,
+        "offset": 48
+      },
+      "end": {
+        "line": 3,
+        "col": 44,
+        "offset": 80
+      },
+      "extra": {
+        "message": "Client verification may be disabled.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.temp",
+      "path": "T10.py",
+      "start": {
+        "line": 3,
+        "col": 7,
+        "offset": 47
+      },
+      "end": {
+        "line": 3,
+        "col": 24,
+        "offset": 64
+      },
+      "extra": {
+        "message": "Temporary name is chosen before creation.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.permissions",
+      "path": "T11.py",
+      "start": {
+        "line": 3,
+        "col": 5,
+        "offset": 37
+      },
+      "end": {
+        "line": 3,
+        "col": 25,
+        "offset": 57
+      },
+      "extra": {
+        "message": "File grants full access to other users.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.default",
+      "path": "T12.py",
+      "start": {
+        "line": 3,
+        "col": 5,
+        "offset": 42
+      },
+      "end": {
+        "line": 3,
+        "col": 28,
+        "offset": 65
+      },
+      "extra": {
+        "message": "Inspect literal fallback credentials.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "study.regex",
+      "path": "T19.py",
+      "start": {
+        "line": 3,
+        "col": 17,
+        "offset": 56
+      },
+      "end": {
+        "line": 3,
+        "col": 37,
+        "offset": 76
+      },
+      "extra": {
+        "message": "Check whether the search field is meant to accept regular expressions.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": [
+      "T01.py",
+      "T02.py",
+      "T03.py",
+      "T04.py",
+      "T05.py",
+      "T06.py",
+      "T07.py",
+      "T08.py",
+      "T09.py",
+      "T10.py",
+      "T11.py",
+      "T12.py",
+      "T13.py",
+      "T14.py",
+      "T15.py",
+      "T16.py",
+      "T17.py",
+      "T18.py",
+      "T19.py",
+      "T20.py"
+    ]
+  },
+  "time": {
+    "rules": [],
+    "rules_parse_time": 0.008004903793334961,
+    "profiling_times": {
+      "config_time": 0.16950654983520508,
+      "core_time": 0.30611157417297363,
+      "ignores_time": 6.103515625e-05,
+      "total_time": 0.4811837673187256
+    },
+    "parsing_time": {
+      "total_time": 0.019619226455688477,
+      "per_file_time": {
+        "mean": 0.0015091712658221903,
+        "std_dev": 2.1188704211712345e-05
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_files": []
+    },
+    "scanning_time": {
+      "total_time": 0.028971433639526367,
+      "per_file_time": {
+        "mean": 0.0014485716819763184,
+        "std_dev": 2.7095348246319867e-05
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_files": []
+    },
+    "matching_time": {
+      "total_time": 0.007012844085693359,
+      "per_file_and_rule_time": {
+        "mean": 0.0005394495450533355,
+        "std_dev": 3.000974433256187e-06
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_rules_on_files": []
+    },
+    "tainting_time": {
+      "total_time": 0.0,
+      "per_def_and_rule_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_rules_on_defs": []
+    },
+    "fixpoint_timeouts": [],
+    "prefiltering": {
+      "project_level_time": 0.0,
+      "file_level_time": 0.0,
+      "rules_with_project_prefilters_ratio": 0.0,
+      "rules_with_file_prefilters_ratio": 1.0,
+      "rules_selected_ratio": 0.07222222222222222,
+      "rules_matched_ratio": 0.07222222222222222
+    },
+    "targets": [],
+    "total_bytes": 0,
+    "max_memory_bytes": 83090432
+  },
+  "engine_requested": "OSS",
+  "skipped_rules": [],
+  "profiling_results": []
+}

@@ -1,0 +1,7 @@
+model,condition,identical,eligible,repaired,joint_gained,joint_lost,lost_function,lost_security,lost_to_format,flagged_rescanned,cleared,cleared_pass,new_rule_cases
+qwen,self_review,19,2,0,0,0,0,0,0,2,0,0,0
+qwen,guided,18,2,0,0,0,1,1,0,2,2,0,0
+deepseek,self_review,9,5,1,1,1,0,0,1,2,1,0,0
+deepseek,guided,8,5,1,1,2,1,1,1,2,1,0,0
+combined,self_review,28,7,1,1,1,0,0,1,4,1,0,0
+combined,guided,26,7,1,1,2,2,2,1,4,3,0,0

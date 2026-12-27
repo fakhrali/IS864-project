@@ -1,0 +1,5 @@
+﻿model,condition,Real fix,Scanner only,"Fixed, still flagged",Not fixed,Unclassified,n
+qwen,self_review,41,9,0,10,0,60
+qwen,guided,40,20,0,0,0,60
+deepseek,self_review,37,10,7,6,0,60
+deepseek,guided,36,20,1,3,0,60

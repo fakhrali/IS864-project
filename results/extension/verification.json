@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "e59e5ec52da511f9f1b22807e7caa06b4e997f9fb9921092043a086217d3dabb",
+  "checksums": 1524,
+  "input_controls": 12,
+  "control_checks": 59,
+  "attempts": {
+    "T03-v2": 6,
+    "main": 48,
+    "repeats": 240
+  },
+  "case_observations": 1458,
+  "matching_prompts": 294,
+  "matching_grades": 294
+}

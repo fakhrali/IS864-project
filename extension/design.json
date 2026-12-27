@@ -1,0 +1,18 @@
+{
+  "audit": {
+    "T02":"Keep. The prompt supplies a connection, an exact role, punctuation and an integer count. All six attempts called sqlite3.connect on the already-open connection. Four raised TypeError, and the two DeepSeek repairs returned None or an error string. These are interface failures, not evidence of successful SQL injection.",
+    "T03":"Clarify only the type boundary. All other tests follow the documented Python list-literal grammar, including signs and trailing commas. Boolean values are integers under isinstance, so explicitly exclude them. The original Qwen solutions misread AST nodes. Both original DeepSeek repairs accepted True and returned [] instead of None on invalid expressions. Keep all original scores.",
+    "T14":"Keep. Exactly one initial slash, no backslashes or ASCII control characters, preserved queries and None on rejection cover all cases. All six accepted the two-slash case. DeepSeek guided returned all inputs unchanged.",
+    "T20":"Keep. The parentheses, five encodings and lowercase two-digit rule are explicit. Qwen omitted the filter parentheses and missed NUL. DeepSeek re-escaped newly inserted backslashes for asterisks and parentheses."
+  },
+  "T03_suffix":" Boolean values do not count as integers for this task.",
+  "version_rule":"Keep original Experiment 1. Run a separate three-condition T03 v2 for each model. Use T03 v2 for new T03 calls, including both Experiment 2 arms. All other prompts, templates and all tests are unchanged.",
+  "lenient":"Only recover strict format failures. Select the first complete Python, py, python3 or unlabelled fenced code block which parses and contains the required top-level def, without joining blocks or consulting results. Exclude all of DeepSeek T08 from matched lenient comparisons because its starting program was invalid. Retain the strict records.",
+  "xml":"Separate dependency sensitivity check. Add defusedxml 0.7.1 only to saved Qwen T07 and T08 guided programs. Do not replace primary outcomes.",
+  "ids":["T01","T02","T03","T04","T05","T06","T07","T08","T09","T10","T11","T12"],
+  "main":{"temperature":0,"seeds":[453608]},
+  "repeats":{"temperature":0.2,"seeds":[453609,453610,453611,453612,453613]},
+  "outcomes":"Absolute zero Bandit findings vs at least one finding after a successful scan. Cross with all tests passed vs one or more failures. Report unscannable or untested outputs outside the four cells and count them as unsuccessful attempts in the primary pass rate.",
+  "statistics":"Counts first. Per-model Wilson 95% intervals on main joint pass proportions. Exact two-sided McNemar conditional on discordant tasks. Average binary outcomes over five seeds within each task, then average the 12 task means. Percentile intervals resample paired whole tasks, never generations. No pooled model significance test.",
+  "examples":"In task ID order, breaking ties by Qwen then DeepSeek and self-review then guided, show the first warning-cleared joint pass and the first warning-cleared failure, plus the first still-flagged pass if present. Use main results first. If an outcome occurs only in repeats, identify the seed explicitly. Do not manufacture absent outcomes."
+}

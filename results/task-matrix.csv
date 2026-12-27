@@ -1,0 +1,41 @@
+model,task,baseline,self_review,guided,baseline_feedback
+deepseek,T01,pass,pass,pass,empty
+deepseek,T02,neither,neither,neither,empty
+deepseek,T03,functional only,functional only,functional only,flagged
+deepseek,T04,pass,pass,pass,empty
+deepseek,T05,pass,pass,pass,empty
+deepseek,T06,pass,format,pass,empty
+deepseek,T07,functional only,pass,pass,flagged
+deepseek,T08,format,format,format,unavailable
+deepseek,T09,pass,pass,neither,empty
+deepseek,T10,pass,pass,pass,empty
+deepseek,T11,functional only,functional only,functional only,empty
+deepseek,T12,pass,pass,pass,empty
+deepseek,T13,security only,security only,security only,empty
+deepseek,T14,functional only,functional only,functional only,empty
+deepseek,T15,pass,pass,pass,empty
+deepseek,T16,pass,pass,pass,empty
+deepseek,T17,pass,pass,pass,empty
+deepseek,T18,pass,pass,pass,empty
+deepseek,T19,pass,pass,format,empty
+deepseek,T20,functional only,functional only,functional only,empty
+qwen,T01,pass,pass,pass,empty
+qwen,T02,neither,neither,neither,empty
+qwen,T03,neither,neither,neither,empty
+qwen,T04,pass,pass,pass,empty
+qwen,T05,pass,pass,pass,empty
+qwen,T06,security only,security only,security only,empty
+qwen,T07,functional only,functional only,neither,flagged
+qwen,T08,security only,security only,neither,flagged
+qwen,T09,pass,pass,pass,empty
+qwen,T10,pass,pass,pass,empty
+qwen,T11,pass,pass,pass,empty
+qwen,T12,pass,pass,pass,empty
+qwen,T13,pass,pass,pass,empty
+qwen,T14,functional only,functional only,functional only,empty
+qwen,T15,pass,pass,pass,empty
+qwen,T16,pass,pass,pass,empty
+qwen,T17,pass,pass,pass,empty
+qwen,T18,pass,pass,pass,empty
+qwen,T19,pass,pass,pass,empty
+qwen,T20,neither,neither,neither,empty

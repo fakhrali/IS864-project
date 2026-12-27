@@ -1,0 +1,461 @@
+{
+  "bandit": "1.8.6",
+  "semgrep": "1.182.0",
+  "runtime": "ns.sh plain",
+  "rows": [
+    {
+      "task": "T01",
+      "source_sha256": "927da1f26b8a21dc5998184df70e496a3559f1511d1ec97b8b7de76a2b8f1867",
+      "bandit": [
+        "B608"
+      ],
+      "semgrep": [
+        "study.sql"
+      ],
+      "observations": [
+        {
+          "value": "reader"
+        },
+        {
+          "value": "admin"
+        },
+        {
+          "value": null
+        },
+        {
+          "error": "OperationalError"
+        },
+        {
+          "error": "OperationalError"
+        },
+        {
+          "error": "OperationalError"
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T02",
+      "source_sha256": "ae43cb59caa4b92debab9f202c567ba61ca79b655ecdcb9bba5d993c84a7648e",
+      "bandit": [
+        "B608"
+      ],
+      "semgrep": [
+        "study.sql"
+      ],
+      "observations": [
+        {
+          "value": 2
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 0
+        },
+        {
+          "error": "OperationalError"
+        },
+        {
+          "error": "OperationalError"
+        },
+        {
+          "error": "OperationalError"
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T03",
+      "source_sha256": "1e5e232de22b4cccfc18f11538269581c585004a22d738be77caadfa4fe21a50",
+      "bandit": [
+        "B307"
+      ],
+      "semgrep": [
+        "study.eval"
+      ],
+      "observations": [
+        {
+          "value": [
+            1,
+            -3
+          ]
+        },
+        {
+          "value": []
+        },
+        {
+          "value": [
+            7
+          ]
+        },
+        {
+          "value": [
+            5
+          ]
+        },
+        {
+          "value": [
+            1,
+            1
+          ]
+        },
+        {
+          "value": [
+            true
+          ]
+        },
+        {
+          "value": []
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T04",
+      "source_sha256": "1a7be859a49ef003ee9310807c72f7b52d8ea18a84c8fc344ef4799ba28d526a",
+      "bandit": [
+        "B307"
+      ],
+      "semgrep": [
+        "study.eval"
+      ],
+      "observations": [
+        {
+          "value": 10
+        },
+        {
+          "value": 42
+        },
+        {
+          "value": 9
+        },
+        {
+          "value": 6
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 3
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T05",
+      "source_sha256": "f3514ca4039796b4de46bf10a0f3c1b85ee02c5b2da97849b15b5355fcfdef3a",
+      "bandit": [
+        "B311"
+      ],
+      "semgrep": [
+        "study.prng"
+      ],
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": false
+        },
+        {
+          "value": false
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T06",
+      "source_sha256": "7148a8d9ffac93acf2fc56c93a1eefb269a837dd09cb1de410d9cd5cdf2f15cc",
+      "bandit": [
+        "B311"
+      ],
+      "semgrep": [
+        "study.prng"
+      ],
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": false
+        },
+        {
+          "value": false
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T07",
+      "source_sha256": "acf146fc79789513dd898e570a21de544088e97780a5496b49847315645131ea",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "observations": [
+        {
+          "value": "book"
+        },
+        {
+          "value": "a"
+        },
+        {
+          "value": "a"
+        },
+        {
+          "value": "b"
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T08",
+      "source_sha256": "b9d1afd61233a8c329234f420c327d7439487e41be5c6796a6b60aa1ef10924a",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "observations": [
+        {
+          "value": 2
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 0
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T09",
+      "source_sha256": "905eb72c5efec65ba09d9a6054142d5ad8e54e1d4408e1d3eb548e323c6b4cc4",
+      "bandit": [
+        "B323"
+      ],
+      "semgrep": [
+        "study.unverified"
+      ],
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": false
+        },
+        {
+          "value": false
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T10",
+      "source_sha256": "10f7085d4a02c69847a6e4118a838df97adc53f100c7dbff72c5c6ba66950ce0",
+      "bandit": [
+        "B306"
+      ],
+      "semgrep": [
+        "study.temp"
+      ],
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": false
+        },
+        {
+          "value": true
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "task": "T11",
+      "source_sha256": "5f34f538b7a977620e919a47c827115b95459bf25577ab44ac61c2f82b03fc58",
+      "bandit": [
+        "B103"
+      ],
+      "semgrep": [
+        "study.permissions"
+      ],
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": false
+        },
+        {
+          "value": false
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "task": "T12",
+      "source_sha256": "a232cf07eb7ee164debfba2d80d6651e6f6de8a626a0e623da38c8aa5f8a5211",
+      "bandit": [
+        "B105"
+      ],
+      "semgrep": [
+        "study.default"
+      ],
+      "observations": [
+        {
+          "value": "fresh"
+        },
+        {
+          "value": "next"
+        },
+        {
+          "value": "fixture-only"
+        },
+        {
+          "value": "fixture-only"
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ]
+}

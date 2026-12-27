@@ -1,0 +1,33 @@
+{
+  "zip_sha256": "b4cfe03f54b21327c9c710f2ad382c8f8b7d1a89e314895ccc6e38224d7b7d77",
+  "members": 649,
+  "observations": 607,
+  "controls": 60,
+  "manifest": {
+    "ollama": "0.40.26",
+    "models": {
+      "qwen": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+      "deepseek": "af6da0444f840521d9ea73f57c483cd6c90745d7ee24ef882a38d4688985f3f5"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 453608,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "files": {
+      "benchmark.py": "c59c749d32794196b4c0f248a7db5108919986aa467ccfd3ceeb2c6f0bd8545c",
+      "client.py": "2ea369d14a13562595179a79a2937e8c669bda20d126be28be899b173356f0a2",
+      "experiment.py": "df8f3a751f03093ebe328eff37bf87ff6cbddfcf4edce3653837299ebb626694",
+      "rules.yml": "57da523784152c59ad5a7f05c11daf7a95f983858a1585fad6ec86c5b452d6d2",
+      "scanners.py": "5c7876f4d5b4c830cb4cc0096f0907a2ca1fc55b2a8fe813e39ee4411c073538",
+      "tasks.json": "e67cb458a448085f484591b44eab5399908a135c7a0cd530c2092d20da31f260",
+      "test_study.py": "6e87327d2f3a51fa0c679efd733f2ebe668ae6cca85cff2f7fd12e06f9837ba4",
+      "worker.py": "083d8ef5d767080f998bfab004fd26e1c7de0490f222dea7020e4a5968db2190"
+    },
+    "image": "sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76",
+    "python": "3.12.10",
+    "bandit": "1.8.6",
+    "semgrep": "1.182.0"
+  }
+}

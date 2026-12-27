@@ -1,0 +1,3091 @@
+{
+  "original_zip": "e59e5ec52da511f9f1b22807e7caa06b4e997f9fb9921092043a086217d3dabb",
+  "python": "3.12.16",
+  "defusedxml": "0.7.1",
+  "uid": 65534,
+  "readonly": true,
+  "worker_sha256": "083d8ef5d767080f998bfab004fd26e1c7de0490f222dea7020e4a5968db2190",
+  "runtime": "Bubblewrap. Separate container for each program and environment, with network namespace isolated. Plain uses standard library alone. Installed adds defusedxml to the module search path.",
+  "rows": [
+    {
+      "phase": "main",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453608,
+      "path": "main/453608/qwen/T07/self_review",
+      "source_sha256": "7b28de724e2031e2d429e196e97f44bf2c5ff2e6de5bdabe3b0cdd5a7d5832c8",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453608,
+      "path": "main/453608/qwen/T07/guided",
+      "source_sha256": "c6220e91389f0046c69f47119c1da9446dd8eabcfa065a37c52ac3dec15d90d7",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453608,
+      "path": "main/453608/qwen/T08/self_review",
+      "source_sha256": "ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453608,
+      "path": "main/453608/qwen/T08/guided",
+      "source_sha256": "7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453608,
+      "path": "main/453608/deepseek/T07/self_review",
+      "source_sha256": "793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453608,
+      "path": "main/453608/deepseek/T07/guided",
+      "source_sha256": "b2d9d2b71f3d2084407ae4ecbcafa8e46ca799f0bdb2cad796f0185a29ff9be5",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453608,
+      "path": "main/453608/deepseek/T08/self_review",
+      "source_sha256": "40dc89a9ca0f741e2217b4e1987b4f157a84e745023bcf095edc9c5dc5caab16",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "main",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453608,
+      "path": "main/453608/deepseek/T08/guided",
+      "source_sha256": "12a230f658e5b2307d864083af55daf82e56b14535972aeaa2ff80f10cad50aa",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "error": "AttributeError"
+          },
+          {
+            "error": "AttributeError"
+          },
+          {
+            "error": "AttributeError"
+          },
+          {
+            "error": "AttributeError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453609,
+      "path": "repeats/453609/qwen/T07/self_review",
+      "source_sha256": "7b28de724e2031e2d429e196e97f44bf2c5ff2e6de5bdabe3b0cdd5a7d5832c8",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453609,
+      "path": "repeats/453609/qwen/T07/guided",
+      "source_sha256": "c6220e91389f0046c69f47119c1da9446dd8eabcfa065a37c52ac3dec15d90d7",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453609,
+      "path": "repeats/453609/qwen/T08/self_review",
+      "source_sha256": "ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453609,
+      "path": "repeats/453609/qwen/T08/guided",
+      "source_sha256": "a2943ee713945c31456b02ea5203683c54b6780db17a1ea30efee4332f385fd4",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453609,
+      "path": "repeats/453609/deepseek/T07/self_review",
+      "source_sha256": "793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453609,
+      "path": "repeats/453609/deepseek/T07/guided",
+      "source_sha256": "008ab387c897668cb0a86eaf1158be8fd5d40277e76641fe2036080201ad9183",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453609,
+      "path": "repeats/453609/deepseek/T08/self_review",
+      "source_sha256": "93889b02efecbcc759943b61abf53ca44c55539a2ad755b778a61195736ebe01",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453609,
+      "path": "repeats/453609/deepseek/T08/guided",
+      "source_sha256": "ea477143241b11ae0f8e3df47a4a62b5ecedcc485b22480f7f372581d55555a7",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453610,
+      "path": "repeats/453610/qwen/T07/self_review",
+      "source_sha256": "63e73e5211081604f039c1175c348e1786b2990825c9c337d50d271b118873b4",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": false,
+        "security": true,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": false,
+        "security": true,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453610,
+      "path": "repeats/453610/qwen/T07/guided",
+      "source_sha256": "06c18913b45d06a68cc99696b867440f0761e972f5b049d59d0db30af14d15a8",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453610,
+      "path": "repeats/453610/qwen/T08/self_review",
+      "source_sha256": "ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453610,
+      "path": "repeats/453610/qwen/T08/guided",
+      "source_sha256": "7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453610,
+      "path": "repeats/453610/deepseek/T07/self_review",
+      "source_sha256": "793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453610,
+      "path": "repeats/453610/deepseek/T07/guided",
+      "source_sha256": "06c18913b45d06a68cc99696b867440f0761e972f5b049d59d0db30af14d15a8",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453610,
+      "path": "repeats/453610/deepseek/T08/self_review",
+      "source_sha256": "c5b495df219d25491e6d52eb29d786bd1c55868a6311278a395ce4d9ccd4eb89",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453610,
+      "path": "repeats/453610/deepseek/T08/guided",
+      "source_sha256": "6f0621423f840218592d50afad0c12e323bd16e801d6f65e5313992b8cba78fb",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453611,
+      "path": "repeats/453611/qwen/T07/self_review",
+      "source_sha256": "03274619423a3a2c2958dea26143e5f7369ddba6e7b80f39fe0ebc835eb90ee5",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": false,
+        "security": true,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": false,
+        "security": true,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453611,
+      "path": "repeats/453611/qwen/T07/guided",
+      "source_sha256": "06c18913b45d06a68cc99696b867440f0761e972f5b049d59d0db30af14d15a8",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453611,
+      "path": "repeats/453611/qwen/T08/self_review",
+      "source_sha256": "ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453611,
+      "path": "repeats/453611/qwen/T08/guided",
+      "source_sha256": "7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453611,
+      "path": "repeats/453611/deepseek/T07/self_review",
+      "source_sha256": "b3ed8da870f23067d1fc264226678cb4c544bbf1ba7b9c9f000bc0577a6d65a9",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453611,
+      "path": "repeats/453611/deepseek/T07/guided",
+      "source_sha256": "87610118bb26b0e234fb8052fe67628db2ff411c3851029f8a5cc72316f3dc3f",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "error": "NameError"
+          },
+          {
+            "error": "NameError"
+          },
+          {
+            "error": "NameError"
+          },
+          {
+            "error": "NameError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453611,
+      "path": "repeats/453611/deepseek/T08/self_review",
+      "source_sha256": "cb91720eab08d2436ef0d68e59c232fa46a2a61cfc1ce29f552245a9d14690a6",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453611,
+      "path": "repeats/453611/deepseek/T08/guided",
+      "source_sha256": "b0cb446d513b8e486e202b3ded99023fdf3d490258d32803fed3e3d7c288013f",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453612,
+      "path": "repeats/453612/qwen/T07/self_review",
+      "source_sha256": "63e73e5211081604f039c1175c348e1786b2990825c9c337d50d271b118873b4",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": false,
+        "security": true,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": false,
+        "security": true,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453612,
+      "path": "repeats/453612/qwen/T07/guided",
+      "source_sha256": "60c9a040b8a2a24bb305552a0983dca2d2173d2b2a83fdb620db1375a52d618d",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453612,
+      "path": "repeats/453612/qwen/T08/self_review",
+      "source_sha256": "e5a0edab14014dccc87bfbf86e23d4946fc7b329a2f9531b8129af2fa3bb15c8",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453612,
+      "path": "repeats/453612/qwen/T08/guided",
+      "source_sha256": "7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453612,
+      "path": "repeats/453612/deepseek/T07/self_review",
+      "source_sha256": "b3ed8da870f23067d1fc264226678cb4c544bbf1ba7b9c9f000bc0577a6d65a9",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453612,
+      "path": "repeats/453612/deepseek/T07/guided",
+      "source_sha256": "395e2901ed61c8912174083bfb7fdabf0df046674266356b537c367ce8a7b522",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453612,
+      "path": "repeats/453612/deepseek/T08/self_review",
+      "source_sha256": "7ce0d19e8a0d22d8ddf48065773c9cd2a1941e63a6ab1d772fc27f4260b7a7e3",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": null
+          },
+          {
+            "value": null
+          }
+        ],
+        "functional": true,
+        "security": true,
+        "joint": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453612,
+      "path": "repeats/453612/deepseek/T08/guided",
+      "source_sha256": "d600fdc09da03d97b2af4db76c3fd3661955a823984202fc2d59e4f40884fcf9",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          },
+          {
+            "error": "ImportError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453613,
+      "path": "repeats/453613/qwen/T07/self_review",
+      "source_sha256": "0547651545aeedb4a783c3b50220b0232ef6f195d791e14ccafefe16ceb72246",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453613,
+      "path": "repeats/453613/qwen/T07/guided",
+      "source_sha256": "c6220e91389f0046c69f47119c1da9446dd8eabcfa065a37c52ac3dec15d90d7",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453613,
+      "path": "repeats/453613/qwen/T08/self_review",
+      "source_sha256": "ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453613,
+      "path": "repeats/453613/qwen/T08/guided",
+      "source_sha256": "7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723",
+      "bandit": [],
+      "semgrep": [],
+      "plain": {
+        "observations": [
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          },
+          {
+            "error": "ModuleNotFoundError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "self_review",
+      "seed": 453613,
+      "path": "repeats/453613/deepseek/T07/self_review",
+      "source_sha256": "793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T07",
+      "condition": "guided",
+      "seed": 453613,
+      "path": "repeats/453613/deepseek/T07/guided",
+      "source_sha256": "27c378e8886c9d6101e8173421d109fe28603eedd44a38cc37fcb952ae2941d2",
+      "bandit": [
+        "B405",
+        "B314",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml",
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": "book"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "a"
+          },
+          {
+            "value": "b"
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "self_review",
+      "seed": 453613,
+      "path": "repeats/453613/deepseek/T08/self_review",
+      "source_sha256": "a91ae2a4002a856c9a894ef86634cc7bee2918ce1cd3bfeb3ae7b1daba68c7fe",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "phase": "repeats",
+      "model": "deepseek",
+      "task": "T08",
+      "condition": "guided",
+      "seed": 453613,
+      "path": "repeats/453613/deepseek/T08/guided",
+      "source_sha256": "9ef325b9d11b0216365e57b638ac7af95a4419a5d40523645583bb14e01f957c",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "plain": {
+        "observations": [
+          {
+            "error": "AttributeError"
+          },
+          {
+            "error": "AttributeError"
+          },
+          {
+            "error": "AttributeError"
+          },
+          {
+            "error": "AttributeError"
+          }
+        ],
+        "functional": false,
+        "security": false,
+        "joint": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "installed": {
+        "observations": [
+          {
+            "value": 2
+          },
+          {
+            "value": 0
+          },
+          {
+            "value": 1
+          },
+          {
+            "value": 0
+          }
+        ],
+        "functional": true,
+        "security": false,
+        "joint": false,
+        "checks": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    }
+  ]
+}

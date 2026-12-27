@@ -1,0 +1,7 @@
+test_failure_handling (test_study.Study.test_failure_handling) ... ok
+test_full_dry_run (test_study.Study.test_full_dry_run) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 26.308s
+
+OK

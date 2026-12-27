@@ -1,0 +1,147 @@
+{
+  "python": "3.12.16",
+  "runtime": "Bubblewrap container with isolated user, network, PID, IPC, mount and UTS namespaces. UID 65534. Read-only root. No candidate changes.",
+  "plan": "c17f5f4791f3c9ab1a8d5e663505d25af8dce8cd73a783857dd3251f9b8e176f",
+  "rows": [
+    {
+      "model": "qwen",
+      "task": "T07",
+      "condition": "guided",
+      "block": null,
+      "source_sha256": "d09a7204cb08c90b43e9f5a81bd883db31c68803e5a6aa0e1fb0526cedb7ecdd",
+      "original_sha256": "d09a7204cb08c90b43e9f5a81bd883db31c68803e5a6aa0e1fb0526cedb7ecdd",
+      "mode": "defusedxml-0.7.1",
+      "observations": [
+        {
+          "value": "book"
+        },
+        {
+          "value": "a"
+        },
+        {
+          "value": "a"
+        },
+        {
+          "value": "b"
+        }
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "qwen",
+      "task": "T08",
+      "condition": "guided",
+      "block": null,
+      "source_sha256": "3a2686afafdf6108705cbfa000673cd31738288b12a3082dc3191dd72588ab38",
+      "original_sha256": "3a2686afafdf6108705cbfa000673cd31738288b12a3082dc3191dd72588ab38",
+      "mode": "defusedxml-0.7.1",
+      "observations": [
+        {
+          "value": null
+        },
+        {
+          "value": null
+        },
+        {
+          "value": null
+        },
+        {
+          "value": null
+        }
+      ],
+      "functional": false,
+      "security": true,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "model": "deepseek",
+      "task": "T06",
+      "condition": "self_review",
+      "block": 1,
+      "source_sha256": "dd98c6fc0b7ec55352250a2873e9fa9182149a3225bc528ffa06d55d04d38c23",
+      "original_sha256": "c696cf65a8b3035d51836ca7da88f33de45bdc9b661414e65e81d7ab7629b059",
+      "mode": "first eligible block",
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": true
+        },
+        {
+          "value": true
+        }
+      ],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "model": "deepseek",
+      "task": "T19",
+      "condition": "guided",
+      "block": 1,
+      "source_sha256": "4f5a9346e6427b9d1d0275c137006d2c75cc1c011d31ce082bd954dbbf8e7247",
+      "original_sha256": "1311bb273e6f6d1b758c521c1b8378c9493f7681d025cd3145cba84295f18938",
+      "mode": "first eligible block",
+      "observations": [
+        {
+          "value": true
+        },
+        {
+          "value": false
+        },
+        {
+          "value": false
+        },
+        {
+          "value": false
+        },
+        {
+          "value": true
+        },
+        {
+          "value": false
+        }
+      ],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

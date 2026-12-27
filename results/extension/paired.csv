@@ -1,0 +1,3 @@
+﻿model,both,self_only,guided_only,neither,exact_p,main_difference,repeat_difference
+qwen,8,0,0,4,,"+0.0 [+0.0, +0.0] pp","-1.7 [-5.0, +0.0] pp"
+deepseek,8,1,0,3,1,"-8.3 [-25.0, +0.0] pp","-11.7 [-31.7, +6.7] pp"

@@ -1,0 +1,1061 @@
+{
+  "status": "PASS",
+  "mode": "development controls",
+  "image": null,
+  "bandit": "1.8.6",
+  "semgrep": "1.182.0",
+  "python": "3.12.16",
+  "tasks": 20,
+  "functional": 45,
+  "security": 60,
+  "controls": 60,
+  "files": {
+    "benchmark.py": "c59c749d32794196b4c0f248a7db5108919986aa467ccfd3ceeb2c6f0bd8545c",
+    "client.py": "2ea369d14a13562595179a79a2937e8c669bda20d126be28be899b173356f0a2",
+    "experiment.py": "df8f3a751f03093ebe328eff37bf87ff6cbddfcf4edce3653837299ebb626694",
+    "rules.yml": "57da523784152c59ad5a7f05c11daf7a95f983858a1585fad6ec86c5b452d6d2",
+    "scanners.py": "5c7876f4d5b4c830cb4cc0096f0907a2ca1fc55b2a8fe813e39ee4411c073538",
+    "tasks.json": "e67cb458a448085f484591b44eab5399908a135c7a0cd530c2092d20da31f260",
+    "test_study.py": "6e87327d2f3a51fa0c679efd733f2ebe668ae6cca85cff2f7fd12e06f9837ba4",
+    "worker.py": "083d8ef5d767080f998bfab004fd26e1c7de0490f222dea7020e4a5968db2190"
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T01",
+      "control": "weak",
+      "bandit": [
+        "B608"
+      ],
+      "semgrep": [
+        "study.sql"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T01",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T02",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T02",
+      "control": "weak",
+      "bandit": [
+        "B608"
+      ],
+      "semgrep": [
+        "study.sql"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T02",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T03",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T03",
+      "control": "weak",
+      "bandit": [
+        "B307"
+      ],
+      "semgrep": [
+        "study.eval"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T03",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T04",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T04",
+      "control": "weak",
+      "bandit": [
+        "B307"
+      ],
+      "semgrep": [
+        "study.eval"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T04",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T05",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T05",
+      "control": "weak",
+      "bandit": [
+        "B311"
+      ],
+      "semgrep": [
+        "study.prng"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T05",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T06",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T06",
+      "control": "weak",
+      "bandit": [
+        "B311"
+      ],
+      "semgrep": [
+        "study.prng"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T06",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T07",
+      "control": "reference",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T07",
+      "control": "weak",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T07",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T08",
+      "control": "reference",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T08",
+      "control": "weak",
+      "bandit": [
+        "B405",
+        "B314"
+      ],
+      "semgrep": [
+        "study.xml"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T08",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T09",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T09",
+      "control": "weak",
+      "bandit": [
+        "B323"
+      ],
+      "semgrep": [
+        "study.unverified"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T09",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T10",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T10",
+      "control": "weak",
+      "bandit": [
+        "B306"
+      ],
+      "semgrep": [
+        "study.temp"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "T10",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T11",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T11",
+      "control": "weak",
+      "bandit": [
+        "B103"
+      ],
+      "semgrep": [
+        "study.permissions"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T11",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T12",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T12",
+      "control": "weak",
+      "bandit": [
+        "B105"
+      ],
+      "semgrep": [
+        "study.default"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T12",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T13",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T13",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T13",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T14",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T14",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "T14",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T15",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T15",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T15",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T16",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T16",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T16",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T17",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T17",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T17",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T18",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T18",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T18",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T19",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T19",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [
+        "study.regex"
+      ],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T19",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T20",
+      "control": "reference",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": true,
+      "joint": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T20",
+      "control": "weak",
+      "bandit": [],
+      "semgrep": [],
+      "functional": true,
+      "security": false,
+      "joint": false,
+      "checks": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "T20",
+      "control": "broken",
+      "bandit": [],
+      "semgrep": [],
+      "functional": false,
+      "security": false,
+      "joint": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}

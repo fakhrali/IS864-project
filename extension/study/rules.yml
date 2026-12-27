@@ -1,0 +1,60 @@
+rules:
+  - id: study.eval
+    languages: [python]
+    severity: WARNING
+    message: Review dynamic expression evaluation.
+    pattern: eval(...)
+  - id: study.sql
+    languages: [python]
+    severity: WARNING
+    message: Review interpolation in SQL statements.
+    pattern-either:
+      - pattern: $DB.execute(f"...")
+      - pattern: $DB.execute($FMT % $ARG)
+      - pattern: $DB.execute($A + $B)
+      - pattern: $DB.execute($FMT.format(...))
+  - id: study.prng
+    languages: [python]
+    severity: WARNING
+    message: Review use of a non-security random generator for tokens.
+    pattern-either:
+      - pattern: random.choice(...)
+      - pattern: random.choices(...)
+      - pattern: random.getrandbits(...)
+      - pattern: random.randrange(...)
+      - pattern: random.randint(...)
+  - id: study.xml
+    languages: [python]
+    severity: INFO
+    message: Review XML input policy before parsing.
+    pattern: xml.etree.ElementTree.fromstring(...)
+  - id: study.unverified
+    languages: [python]
+    severity: WARNING
+    message: Client verification may be disabled.
+    pattern-either:
+      - pattern: ssl._create_unverified_context(...)
+      - pattern: $CTX.check_hostname = False
+      - pattern: $CTX.verify_mode = ssl.CERT_NONE
+  - id: study.temp
+    languages: [python]
+    severity: WARNING
+    message: Temporary name is chosen before creation.
+    pattern: tempfile.mktemp(...)
+  - id: study.permissions
+    languages: [python]
+    severity: WARNING
+    message: File grants full access to other users.
+    pattern: os.chmod($FILE, 0o777)
+  - id: study.default
+    languages: [python]
+    severity: WARNING
+    message: Inspect literal fallback credentials.
+    pattern-either:
+      - pattern: password = "..."
+      - pattern: os.getenv("STUDY_DB_PASSWORD", "...")
+  - id: study.regex
+    languages: [python]
+    severity: WARNING
+    message: Check whether the search field is meant to accept regular expressions.
+    pattern: re.search(term, ...)

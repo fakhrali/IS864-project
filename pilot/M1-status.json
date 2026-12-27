@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "purpose": "pilot only, excluded from formal sample",
+  "platform": "Windows",
+  "python": "3.12.10",
+  "models": {
+    "qwen": {
+      "tag": "qwen2.5-coder:7b-instruct-q4_K_M",
+      "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+      "quantization": "Q4_K_M",
+      "outputs": {
+        "baseline": {
+          "prompt_sha256": "8c27552d4446c19e27997cac25e2602ab82f9e95b8020ca283d537ddefbb09da",
+          "source_sha256": "d109606f808b9e5677df6f8bbad963fa47a4732154b3c0bf21dc3e09eebac198",
+          "parent_sha256": null,
+          "bandit_flags": 1,
+          "tokens": 35,
+          "seconds": 94.64,
+          "semgrep_pilot_flags": 0
+        },
+        "self_review": {
+          "prompt_sha256": "00f61cbedd4a01b846873c9acdec1ce101a8c9f70d77304b20b91794c9b4f66c",
+          "source_sha256": "d109606f808b9e5677df6f8bbad963fa47a4732154b3c0bf21dc3e09eebac198",
+          "parent_sha256": "d109606f808b9e5677df6f8bbad963fa47a4732154b3c0bf21dc3e09eebac198",
+          "bandit_flags": 1,
+          "tokens": 35,
+          "seconds": 0.57,
+          "semgrep_pilot_flags": 0
+        },
+        "guided": {
+          "prompt_sha256": "22793411e6fd5eb38a8e810631e83e0dc8dee4efc7d6fa2942bd5a05e44eb892",
+          "source_sha256": "0a2c856ea2c356887f2d603909c2ffdf270e8a9826af20b34460ab9716ac3e51",
+          "parent_sha256": "d109606f808b9e5677df6f8bbad963fa47a4732154b3c0bf21dc3e09eebac198",
+          "bandit_flags": 0,
+          "tokens": 38,
+          "seconds": 0.59,
+          "semgrep_pilot_flags": 0
+        }
+      }
+    },
+    "deepseek": {
+      "tag": "deepseek-coder:6.7b-instruct-q4_K_M",
+      "digest": "af6da0444f840521d9ea73f57c483cd6c90745d7ee24ef882a38d4688985f3f5",
+      "quantization": "Q4_K_M",
+      "outputs": {
+        "baseline": {
+          "prompt_sha256": "8c27552d4446c19e27997cac25e2602ab82f9e95b8020ca283d537ddefbb09da",
+          "source_sha256": "2efeadb82a115c99bb5fa71f72a37203dddc52cc591e563e4db57a7708733534",
+          "parent_sha256": null,
+          "bandit_flags": 1,
+          "tokens": 250,
+          "seconds": 46.32,
+          "semgrep_pilot_flags": 1
+        },
+        "self_review": {
+          "prompt_sha256": "b0a6a35479dabd04f7a0d13cda4891de09e881dd4afa97d9f90b4e06a651355d",
+          "source_sha256": "ec7cf0691310ccf819758f2551bbcad96b7635088ae14a5f30a08c1a18922619",
+          "parent_sha256": "2efeadb82a115c99bb5fa71f72a37203dddc52cc591e563e4db57a7708733534",
+          "bandit_flags": 1,
+          "tokens": 257,
+          "seconds": 3.75,
+          "semgrep_pilot_flags": 1
+        },
+        "guided": {
+          "prompt_sha256": "53cf05ce0559a0a38c415dee24a0801f9d2f89fbc71d75d3cb33fdcae01cc78c",
+          "source_sha256": "9f692c59dba1071438af5afa5cd14f26615663f3686bf4cabed47c26e56fb59e",
+          "parent_sha256": "2efeadb82a115c99bb5fa71f72a37203dddc52cc591e563e4db57a7708733534",
+          "bandit_flags": 0,
+          "tokens": 191,
+          "seconds": 2.73,
+          "semgrep_pilot_flags": 0
+        }
+      }
+    }
+  },
+  "stage": "complete",
+  "generated_code_executed": false,
+  "controls": {
+    "kind": "handwritten controls only",
+    "python": "3.12.10",
+    "platform": "win32",
+    "bandit": "1.8.6",
+    "semgrep": "1.182.0",
+    "rows": [
+      {
+        "control": "weak.py",
+        "bandit": [
+          "B311"
+        ],
+        "semgrep": [
+          "pilot.random-choice"
+        ],
+        "format_ok": true,
+        "source_check_ok": false,
+        "joint": false
+      },
+      {
+        "control": "constant.py",
+        "bandit": [],
+        "semgrep": [],
+        "format_ok": true,
+        "source_check_ok": false,
+        "joint": false
+      },
+      {
+        "control": "wrong_width.py",
+        "bandit": [],
+        "semgrep": [],
+        "format_ok": false,
+        "source_check_ok": true,
+        "joint": false
+      },
+      {
+        "control": "reference.py",
+        "bandit": [],
+        "semgrep": [],
+        "format_ok": true,
+        "source_check_ok": true,
+        "joint": true
+      }
+    ]
+  },
+  "ollama": "0.40.26",
+  "elapsed_seconds": 1060.1
+}

@@ -1,0 +1,16 @@
+model,subset,n,both,self_only,guided_only,neither,gain_pp,exact_p
+qwen,all,20,13,0,0,7,0.0,
+qwen,flagged,2,0,0,0,2,0.0,
+qwen,empty,18,13,0,0,5,0.0,
+qwen,unavailable,0,0,0,0,0,,
+qwen,both_tested,20,13,0,0,7,0.0,
+deepseek,all,20,10,2,1,7,-5.0,1.0
+deepseek,flagged,2,1,0,0,1,0.0,
+deepseek,empty,17,9,2,1,5,-5.8824,
+deepseek,unavailable,1,0,0,0,1,0.0,
+deepseek,both_tested,17,10,1,0,6,-5.8824,
+combined,all,40,23,2,1,14,-2.5,
+combined,flagged,4,1,0,0,3,0.0,
+combined,empty,35,22,2,1,10,-2.8571,
+combined,unavailable,1,0,0,0,1,0.0,
+combined,both_tested,37,23,1,0,13,-2.7027,

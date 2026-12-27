@@ -1,0 +1,5 @@
+﻿model,condition,Real fix,Scanner only,"Fixed, still flagged",Not fixed,Unclassified,joint,n,low,high
+qwen,self_review,8,2,0,2,0,8,12,0.3906220888728063,0.8618799089087835
+qwen,guided,8,4,0,0,0,8,12,0.3906220888728063,0.8618799089087835
+deepseek,self_review,9,1,0,2,0,9,12,0.4676946650664418,0.9110583316059429
+deepseek,guided,8,2,0,2,0,8,12,0.3906220888728063,0.8618799089087835

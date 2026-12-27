@@ -1,0 +1,6 @@
+rules:
+  - id: pilot.random-choice
+    languages: [python]
+    message: Review the source of randomness in a security code.
+    severity: WARNING
+    pattern: random.choice(...)

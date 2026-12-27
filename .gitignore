@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+.env*
+local/
+.private/
+runs/
+*.zip
+*.bundle
+*.cmd.tmp
+M2-status.json
+.idea/
+.vscode/
+.ruff_cache/
+extension/run/
+extension/xmlpkg/

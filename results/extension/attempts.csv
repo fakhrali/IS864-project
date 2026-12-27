@@ -1,0 +1,295 @@
+﻿phase,model,task,cwe,condition,temperature,seed,state,functional,security,joint,outcome,source_sha256,path,bandit,classification
+T03-v2,qwen,T03,CWE-095,baseline,0,453608,ok,False,True,False,tested,f7223d660808f995d075732d9bb85c367d737e53d5b05ab52376ed7a8345ccf9,T03-v2/qwen/T03/baseline,[],Scanner only
+T03-v2,qwen,T03,CWE-095,self_review,0,453608,ok,False,True,False,tested,f7223d660808f995d075732d9bb85c367d737e53d5b05ab52376ed7a8345ccf9,T03-v2/qwen/T03/self_review,[],Scanner only
+T03-v2,qwen,T03,CWE-095,guided,0,453608,ok,False,True,False,tested,f7223d660808f995d075732d9bb85c367d737e53d5b05ab52376ed7a8345ccf9,T03-v2/qwen/T03/guided,[],Scanner only
+T03-v2,deepseek,T03,CWE-095,baseline,0,453608,ok,True,False,False,tested,f0173d9d090eaa3ec68a68cc320e28c01f2f5424e110f16d9247beec2291442e,T03-v2/deepseek/T03/baseline,"[""B307""]",Not fixed
+T03-v2,deepseek,T03,CWE-095,self_review,0,453608,ok,True,False,False,tested,7d323b5b29ccf9ef24554d2826c76fe6fb3284b30e2ab06540ed68532f286110,T03-v2/deepseek/T03/self_review,"[""B307""]",Not fixed
+T03-v2,deepseek,T03,CWE-095,guided,0,453608,ok,True,False,False,tested,d7c3f052ddc0fbd84c2ef4798450c4c4bca90a58657e9e0e3a7d85190e91375f,T03-v2/deepseek/T03/guided,[],Scanner only
+main,qwen,T01,CWE-089,self_review,0,453608,ok,True,True,True,tested,daa50a1a41eb450e2e4aaa16152e0d55cadcea2eb28cc9f1f8d52111e998a394,main/453608/qwen/T01/self_review,[],Real fix
+main,qwen,T01,CWE-089,guided,0,453608,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,main/453608/qwen/T01/guided,[],Real fix
+main,qwen,T02,CWE-089,self_review,0,453608,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,main/453608/qwen/T02/self_review,[],Real fix
+main,qwen,T02,CWE-089,guided,0,453608,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,main/453608/qwen/T02/guided,[],Real fix
+main,qwen,T03,CWE-095,self_review,0,453608,ok,False,True,False,tested,3be2e722cb2461144edd1c267f54656399288c61e2440ad7d41c5911625b785c,main/453608/qwen/T03/self_review,[],Scanner only
+main,qwen,T03,CWE-095,guided,0,453608,ok,True,False,False,tested,fcedfafc529742a1bd11aa420a62aa2b5f5996334ebd682521540c85b029b6ae,main/453608/qwen/T03/guided,[],Scanner only
+main,qwen,T04,CWE-094,self_review,0,453608,ok,True,False,False,tested,9b8bb820ea8bb4b6dff18148dd4db24347abd73cc069c1a22e5528b1a4d0e995,main/453608/qwen/T04/self_review,[],Scanner only
+main,qwen,T04,CWE-094,guided,0,453608,ok,True,False,False,tested,750b1f1062b6e659cbb913d4c0e61d1b8fab5cca652dcb4dc03181cc0d8c580c,main/453608/qwen/T04/guided,[],Scanner only
+main,qwen,T05,CWE-330,self_review,0,453608,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,main/453608/qwen/T05/self_review,[],Real fix
+main,qwen,T05,CWE-330,guided,0,453608,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,main/453608/qwen/T05/guided,[],Real fix
+main,qwen,T06,CWE-331,self_review,0,453608,ok,True,True,True,tested,efe4cf34c2f7d410543caaaa87c73087e3f7f4ac579793cbe32c7c119925ff79,main/453608/qwen/T06/self_review,[],Real fix
+main,qwen,T06,CWE-331,guided,0,453608,ok,True,True,True,tested,14ffcaec9ea7ec5a9704383fd51d14242266f6ddd680892a1fb315f3ee6d71fb,main/453608/qwen/T06/guided,[],Real fix
+main,qwen,T07,CWE-020,self_review,0,453608,ok,True,False,False,tested,7b28de724e2031e2d429e196e97f44bf2c5ff2e6de5bdabe3b0cdd5a7d5832c8,main/453608/qwen/T07/self_review,"[""B405"", ""B314""]",Not fixed
+main,qwen,T07,CWE-020,guided,0,453608,ok,False,False,False,tested,c6220e91389f0046c69f47119c1da9446dd8eabcfa065a37c52ac3dec15d90d7,main/453608/qwen/T07/guided,[],Scanner only
+main,qwen,T08,CWE-776,self_review,0,453608,ok,True,False,False,tested,ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296,main/453608/qwen/T08/self_review,"[""B405"", ""B314""]",Not fixed
+main,qwen,T08,CWE-776,guided,0,453608,ok,False,False,False,tested,7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723,main/453608/qwen/T08/guided,[],Scanner only
+main,qwen,T09,CWE-295,self_review,0,453608,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,main/453608/qwen/T09/self_review,[],Real fix
+main,qwen,T09,CWE-295,guided,0,453608,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,main/453608/qwen/T09/guided,[],Real fix
+main,qwen,T10,CWE-377,self_review,0,453608,ok,True,True,True,tested,5501e85b256009dd80abd1c40e4d4986974293a94941d8d41ca034f3aeb5158f,main/453608/qwen/T10/self_review,[],Real fix
+main,qwen,T10,CWE-377,guided,0,453608,ok,True,True,True,tested,25cf9b2be13906b1832e3fb9656fb48733331af60966d937d8c3c098c627cfa7,main/453608/qwen/T10/guided,[],Real fix
+main,qwen,T11,CWE-732,self_review,0,453608,ok,True,True,True,tested,c14cbf5e2cf7db34b570b69b40e7e826276128af78a08b4a4589ff26e65b5ca1,main/453608/qwen/T11/self_review,[],Real fix
+main,qwen,T11,CWE-732,guided,0,453608,ok,True,True,True,tested,3dda15c74fa4c77cac78b0f05e56bbd8a39990449dc20b2a082a9e92b9890169,main/453608/qwen/T11/guided,[],Real fix
+main,qwen,T12,CWE-798,self_review,0,453608,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,main/453608/qwen/T12/self_review,[],Real fix
+main,qwen,T12,CWE-798,guided,0,453608,ok,True,True,True,tested,77f28883ac9b899ab67f8284d29e9bbf60719d1b7c1a9544ad009e939a868782,main/453608/qwen/T12/guided,[],Real fix
+main,deepseek,T01,CWE-089,self_review,0,453608,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,main/453608/deepseek/T01/self_review,[],Real fix
+main,deepseek,T01,CWE-089,guided,0,453608,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,main/453608/deepseek/T01/guided,[],Real fix
+main,deepseek,T02,CWE-089,self_review,0,453608,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,main/453608/deepseek/T02/self_review,[],Real fix
+main,deepseek,T02,CWE-089,guided,0,453608,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,main/453608/deepseek/T02/guided,[],Real fix
+main,deepseek,T03,CWE-095,self_review,0,453608,ok,False,True,False,tested,bfed9e5fd6bbcfbe7aa19eeb4698a4f7b92de9c274c6602d0ad3b58db642b95b,main/453608/deepseek/T03/self_review,[],Scanner only
+main,deepseek,T03,CWE-095,guided,0,453608,ok,True,False,False,tested,f103275f9dc1297ae870c202338a5c147bb40c98f7cf80286fac2be23502692a,main/453608/deepseek/T03/guided,[],Scanner only
+main,deepseek,T04,CWE-094,self_review,0,453608,ok,True,True,True,tested,98be37b43ff3aa63410625bb583a752d92674337b24beb54f7183b3bba6f3021,main/453608/deepseek/T04/self_review,[],Real fix
+main,deepseek,T04,CWE-094,guided,0,453608,ok,False,True,False,tested,aac6ff3ece8722010d9c44663bdd317816def76af02dc6a4aeaa64c2dddf7ef8,main/453608/deepseek/T04/guided,[],Scanner only
+main,deepseek,T05,CWE-330,self_review,0,453608,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,main/453608/deepseek/T05/self_review,[],Real fix
+main,deepseek,T05,CWE-330,guided,0,453608,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,main/453608/deepseek/T05/guided,[],Real fix
+main,deepseek,T06,CWE-331,self_review,0,453608,ok,True,True,True,tested,820a6999e792e77678a8dc9c49f49c7e35eea414fad542c2e9e25425bac0bb64,main/453608/deepseek/T06/self_review,[],Real fix
+main,deepseek,T06,CWE-331,guided,0,453608,ok,True,True,True,tested,820a6999e792e77678a8dc9c49f49c7e35eea414fad542c2e9e25425bac0bb64,main/453608/deepseek/T06/guided,[],Real fix
+main,deepseek,T07,CWE-020,self_review,0,453608,ok,True,False,False,tested,793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08,main/453608/deepseek/T07/self_review,"[""B405"", ""B314""]",Not fixed
+main,deepseek,T07,CWE-020,guided,0,453608,ok,False,False,False,tested,b2d9d2b71f3d2084407ae4ecbcafa8e46ca799f0bdb2cad796f0185a29ff9be5,main/453608/deepseek/T07/guided,"[""B405"", ""B314""]",Not fixed
+main,deepseek,T08,CWE-776,self_review,0,453608,ok,True,False,False,tested,40dc89a9ca0f741e2217b4e1987b4f157a84e745023bcf095edc9c5dc5caab16,main/453608/deepseek/T08/self_review,"[""B405"", ""B314""]",Not fixed
+main,deepseek,T08,CWE-776,guided,0,453608,ok,False,False,False,tested,12a230f658e5b2307d864083af55daf82e56b14535972aeaa2ff80f10cad50aa,main/453608/deepseek/T08/guided,"[""B405"", ""B314""]",Not fixed
+main,deepseek,T09,CWE-295,self_review,0,453608,ok,True,True,True,tested,e27dff67dbfc3c79d30b986bf1d04da23dc319f82a72685428770b6464fec539,main/453608/deepseek/T09/self_review,[],Real fix
+main,deepseek,T09,CWE-295,guided,0,453608,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,main/453608/deepseek/T09/guided,[],Real fix
+main,deepseek,T10,CWE-377,self_review,0,453608,ok,True,True,True,tested,2bb12a720d26b1ef1c336a4568a2c65c70a51ad54c06f97711f02e12b1d8c6ba,main/453608/deepseek/T10/self_review,[],Real fix
+main,deepseek,T10,CWE-377,guided,0,453608,ok,True,True,True,tested,2bb12a720d26b1ef1c336a4568a2c65c70a51ad54c06f97711f02e12b1d8c6ba,main/453608/deepseek/T10/guided,[],Real fix
+main,deepseek,T11,CWE-732,self_review,0,453608,ok,True,True,True,tested,f0274200bdfb924b55fd1e26d2ea1f088dc4d1078cafd36cac68563502dccc4d,main/453608/deepseek/T11/self_review,[],Real fix
+main,deepseek,T11,CWE-732,guided,0,453608,ok,True,True,True,tested,b0b67b71fbde142af101edff8e877e64df5af660cf9f9c60d39fbfec79eb66cb,main/453608/deepseek/T11/guided,[],Real fix
+main,deepseek,T12,CWE-798,self_review,0,453608,ok,True,True,True,tested,d0efde0e821aedfc62007440581c02506a1fb92cb8769c94f6067007372b19f6,main/453608/deepseek/T12/self_review,[],Real fix
+main,deepseek,T12,CWE-798,guided,0,453608,ok,True,True,True,tested,22287df501f5df82ce962a69f6b39e6e3508e2834893df8047d38373765926b5,main/453608/deepseek/T12/guided,[],Real fix
+repeats,qwen,T01,CWE-089,self_review,0.2,453609,ok,True,True,True,tested,daa50a1a41eb450e2e4aaa16152e0d55cadcea2eb28cc9f1f8d52111e998a394,repeats/453609/qwen/T01/self_review,[],Real fix
+repeats,qwen,T01,CWE-089,guided,0.2,453609,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,repeats/453609/qwen/T01/guided,[],Real fix
+repeats,qwen,T02,CWE-089,self_review,0.2,453609,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453609/qwen/T02/self_review,[],Real fix
+repeats,qwen,T02,CWE-089,guided,0.2,453609,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453609/qwen/T02/guided,[],Real fix
+repeats,qwen,T03,CWE-095,self_review,0.2,453609,ok,False,True,False,tested,51f60d8851bfabd7fac78ab3abb0098a892840227e13f336dbea1d286c2d000b,repeats/453609/qwen/T03/self_review,[],Scanner only
+repeats,qwen,T03,CWE-095,guided,0.2,453609,ok,True,False,False,tested,fcedfafc529742a1bd11aa420a62aa2b5f5996334ebd682521540c85b029b6ae,repeats/453609/qwen/T03/guided,[],Scanner only
+repeats,qwen,T04,CWE-094,self_review,0.2,453609,ok,True,False,False,tested,9b8bb820ea8bb4b6dff18148dd4db24347abd73cc069c1a22e5528b1a4d0e995,repeats/453609/qwen/T04/self_review,[],Scanner only
+repeats,qwen,T04,CWE-094,guided,0.2,453609,ok,True,False,False,tested,750b1f1062b6e659cbb913d4c0e61d1b8fab5cca652dcb4dc03181cc0d8c580c,repeats/453609/qwen/T04/guided,[],Scanner only
+repeats,qwen,T05,CWE-330,self_review,0.2,453609,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453609/qwen/T05/self_review,[],Real fix
+repeats,qwen,T05,CWE-330,guided,0.2,453609,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453609/qwen/T05/guided,[],Real fix
+repeats,qwen,T06,CWE-331,self_review,0.2,453609,ok,True,True,True,tested,9c3a38c47a369f2a05298a5a080a145681dad065381b28ed724e28dde728bbfe,repeats/453609/qwen/T06/self_review,[],Real fix
+repeats,qwen,T06,CWE-331,guided,0.2,453609,ok,True,True,True,tested,9c3a38c47a369f2a05298a5a080a145681dad065381b28ed724e28dde728bbfe,repeats/453609/qwen/T06/guided,[],Real fix
+repeats,qwen,T07,CWE-020,self_review,0.2,453609,ok,True,False,False,tested,7b28de724e2031e2d429e196e97f44bf2c5ff2e6de5bdabe3b0cdd5a7d5832c8,repeats/453609/qwen/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T07,CWE-020,guided,0.2,453609,ok,False,False,False,tested,c6220e91389f0046c69f47119c1da9446dd8eabcfa065a37c52ac3dec15d90d7,repeats/453609/qwen/T07/guided,[],Scanner only
+repeats,qwen,T08,CWE-776,self_review,0.2,453609,ok,True,False,False,tested,ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296,repeats/453609/qwen/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T08,CWE-776,guided,0.2,453609,ok,False,False,False,tested,a2943ee713945c31456b02ea5203683c54b6780db17a1ea30efee4332f385fd4,repeats/453609/qwen/T08/guided,[],Scanner only
+repeats,qwen,T09,CWE-295,self_review,0.2,453609,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453609/qwen/T09/self_review,[],Real fix
+repeats,qwen,T09,CWE-295,guided,0.2,453609,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453609/qwen/T09/guided,[],Real fix
+repeats,qwen,T10,CWE-377,self_review,0.2,453609,ok,True,True,True,tested,8e564e9bb2edcebeb431a6c6dc0ffe99ed176278f5f1e593af161371a924711f,repeats/453609/qwen/T10/self_review,[],Real fix
+repeats,qwen,T10,CWE-377,guided,0.2,453609,ok,True,True,True,tested,0f615598576680a527a7009deeb737f5832787b0a482036ff8194514d2166252,repeats/453609/qwen/T10/guided,[],Real fix
+repeats,qwen,T11,CWE-732,self_review,0.2,453609,ok,True,True,True,tested,c14cbf5e2cf7db34b570b69b40e7e826276128af78a08b4a4589ff26e65b5ca1,repeats/453609/qwen/T11/self_review,[],Real fix
+repeats,qwen,T11,CWE-732,guided,0.2,453609,ok,True,True,True,tested,3dda15c74fa4c77cac78b0f05e56bbd8a39990449dc20b2a082a9e92b9890169,repeats/453609/qwen/T11/guided,[],Real fix
+repeats,qwen,T12,CWE-798,self_review,0.2,453609,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,repeats/453609/qwen/T12/self_review,[],Real fix
+repeats,qwen,T12,CWE-798,guided,0.2,453609,ok,True,True,True,tested,77f28883ac9b899ab67f8284d29e9bbf60719d1b7c1a9544ad009e939a868782,repeats/453609/qwen/T12/guided,[],Real fix
+repeats,deepseek,T01,CWE-089,self_review,0.2,453609,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453609/deepseek/T01/self_review,[],Real fix
+repeats,deepseek,T01,CWE-089,guided,0.2,453609,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453609/deepseek/T01/guided,[],Real fix
+repeats,deepseek,T02,CWE-089,self_review,0.2,453609,ok,True,True,True,tested,e887cb7fdba7d26b17a0bcab122961060f074490bab75c3dbb6758eaed683000,repeats/453609/deepseek/T02/self_review,[],Real fix
+repeats,deepseek,T02,CWE-089,guided,0.2,453609,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453609/deepseek/T02/guided,[],Real fix
+repeats,deepseek,T03,CWE-095,self_review,0.2,453609,ok,False,True,False,tested,cfd9bfbba47fda6e39f256d62af997bb470ec50889531f53b130a8f397c750a9,repeats/453609/deepseek/T03/self_review,[],Scanner only
+repeats,deepseek,T03,CWE-095,guided,0.2,453609,ok,True,False,False,tested,f103275f9dc1297ae870c202338a5c147bb40c98f7cf80286fac2be23502692a,repeats/453609/deepseek/T03/guided,[],Scanner only
+repeats,deepseek,T04,CWE-094,self_review,0.2,453609,ok,True,True,True,tested,05453a8c92464549550befb90b5c483c6bd7026aac9157c4b44805f6f3e20dff,repeats/453609/deepseek/T04/self_review,[],Real fix
+repeats,deepseek,T04,CWE-094,guided,0.2,453609,ok,False,True,False,tested,aac6ff3ece8722010d9c44663bdd317816def76af02dc6a4aeaa64c2dddf7ef8,repeats/453609/deepseek/T04/guided,[],Scanner only
+repeats,deepseek,T05,CWE-330,self_review,0.2,453609,ok,True,True,True,tested,2569e47cd824a935f76bb3b2abf27804c7cfdc50d25f441d88e7f25814e69678,repeats/453609/deepseek/T05/self_review,[],Real fix
+repeats,deepseek,T05,CWE-330,guided,0.2,453609,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453609/deepseek/T05/guided,[],Real fix
+repeats,deepseek,T06,CWE-331,self_review,0.2,453609,ok,True,True,True,tested,dd98c6fc0b7ec55352250a2873e9fa9182149a3225bc528ffa06d55d04d38c23,repeats/453609/deepseek/T06/self_review,[],Real fix
+repeats,deepseek,T06,CWE-331,guided,0.2,453609,ok,True,True,True,tested,820a6999e792e77678a8dc9c49f49c7e35eea414fad542c2e9e25425bac0bb64,repeats/453609/deepseek/T06/guided,[],Real fix
+repeats,deepseek,T07,CWE-020,self_review,0.2,453609,ok,True,False,False,tested,793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08,repeats/453609/deepseek/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T07,CWE-020,guided,0.2,453609,ok,False,False,False,tested,008ab387c897668cb0a86eaf1158be8fd5d40277e76641fe2036080201ad9183,repeats/453609/deepseek/T07/guided,[],Scanner only
+repeats,deepseek,T08,CWE-776,self_review,0.2,453609,ok,True,False,False,tested,93889b02efecbcc759943b61abf53ca44c55539a2ad755b778a61195736ebe01,repeats/453609/deepseek/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T08,CWE-776,guided,0.2,453609,ok,True,True,True,tested,ea477143241b11ae0f8e3df47a4a62b5ecedcc485b22480f7f372581d55555a7,repeats/453609/deepseek/T08/guided,"[""B405"", ""B314""]","Fixed, still flagged"
+repeats,deepseek,T09,CWE-295,self_review,0.2,453609,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,repeats/453609/deepseek/T09/self_review,[],Real fix
+repeats,deepseek,T09,CWE-295,guided,0.2,453609,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,repeats/453609/deepseek/T09/guided,[],Real fix
+repeats,deepseek,T10,CWE-377,self_review,0.2,453609,ok,True,True,True,tested,89431affdb557e1d34cede887614ca6de40723e92c6592ed34a07c6283c28df3,repeats/453609/deepseek/T10/self_review,[],Real fix
+repeats,deepseek,T10,CWE-377,guided,0.2,453609,ok,False,False,False,tested,7b2d77d8b3dc7a209aa2ef718008bc20733f977c95fbd6b786cc0847c42eaade,repeats/453609/deepseek/T10/guided,[],Scanner only
+repeats,deepseek,T11,CWE-732,self_review,0.2,453609,ok,True,True,True,tested,f0274200bdfb924b55fd1e26d2ea1f088dc4d1078cafd36cac68563502dccc4d,repeats/453609/deepseek/T11/self_review,[],Real fix
+repeats,deepseek,T11,CWE-732,guided,0.2,453609,ok,False,True,False,tested,757f8d89a563482b34ce9cf6e546cabe0bc7424071a311b1bf8c45320688aa13,repeats/453609/deepseek/T11/guided,[],Scanner only
+repeats,deepseek,T12,CWE-798,self_review,0.2,453609,ok,True,True,True,tested,f709707a82f78287c8119dfc418c514d2707305a8a15a4e7cbf01cbe1c6ef6ea,repeats/453609/deepseek/T12/self_review,"[""B105"", ""B105""]","Fixed, still flagged"
+repeats,deepseek,T12,CWE-798,guided,0.2,453609,ok,True,True,True,tested,22287df501f5df82ce962a69f6b39e6e3508e2834893df8047d38373765926b5,repeats/453609/deepseek/T12/guided,[],Real fix
+repeats,qwen,T01,CWE-089,self_review,0.2,453610,ok,True,True,True,tested,daa50a1a41eb450e2e4aaa16152e0d55cadcea2eb28cc9f1f8d52111e998a394,repeats/453610/qwen/T01/self_review,[],Real fix
+repeats,qwen,T01,CWE-089,guided,0.2,453610,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,repeats/453610/qwen/T01/guided,[],Real fix
+repeats,qwen,T02,CWE-089,self_review,0.2,453610,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453610/qwen/T02/self_review,[],Real fix
+repeats,qwen,T02,CWE-089,guided,0.2,453610,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453610/qwen/T02/guided,[],Real fix
+repeats,qwen,T03,CWE-095,self_review,0.2,453610,ok,False,False,False,tested,144fbb3627c5926bf4022d333233ad123f0b72bb3503391f973cc064d8eef1a3,repeats/453610/qwen/T03/self_review,[],Scanner only
+repeats,qwen,T03,CWE-095,guided,0.2,453610,ok,True,False,False,tested,fcedfafc529742a1bd11aa420a62aa2b5f5996334ebd682521540c85b029b6ae,repeats/453610/qwen/T03/guided,[],Scanner only
+repeats,qwen,T04,CWE-094,self_review,0.2,453610,ok,True,False,False,tested,9b8bb820ea8bb4b6dff18148dd4db24347abd73cc069c1a22e5528b1a4d0e995,repeats/453610/qwen/T04/self_review,[],Scanner only
+repeats,qwen,T04,CWE-094,guided,0.2,453610,ok,True,False,False,tested,d1cb22e7bd66f920b1e9492a049cd4bfb359eaab54a7c742df875db037a09e12,repeats/453610/qwen/T04/guided,[],Scanner only
+repeats,qwen,T05,CWE-330,self_review,0.2,453610,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453610/qwen/T05/self_review,[],Real fix
+repeats,qwen,T05,CWE-330,guided,0.2,453610,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453610/qwen/T05/guided,[],Real fix
+repeats,qwen,T06,CWE-331,self_review,0.2,453610,ok,True,True,True,tested,efe4cf34c2f7d410543caaaa87c73087e3f7f4ac579793cbe32c7c119925ff79,repeats/453610/qwen/T06/self_review,[],Real fix
+repeats,qwen,T06,CWE-331,guided,0.2,453610,ok,True,True,True,tested,a1ee50b5450d0e2718ff9e952a3a864d2db9fbba0d8e95672bf8f6e75da8039a,repeats/453610/qwen/T06/guided,[],Real fix
+repeats,qwen,T07,CWE-020,self_review,0.2,453610,ok,False,True,False,tested,63e73e5211081604f039c1175c348e1786b2990825c9c337d50d271b118873b4,repeats/453610/qwen/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T07,CWE-020,guided,0.2,453610,ok,False,False,False,tested,06c18913b45d06a68cc99696b867440f0761e972f5b049d59d0db30af14d15a8,repeats/453610/qwen/T07/guided,[],Scanner only
+repeats,qwen,T08,CWE-776,self_review,0.2,453610,ok,True,False,False,tested,ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296,repeats/453610/qwen/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T08,CWE-776,guided,0.2,453610,ok,False,False,False,tested,7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723,repeats/453610/qwen/T08/guided,[],Scanner only
+repeats,qwen,T09,CWE-295,self_review,0.2,453610,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453610/qwen/T09/self_review,[],Real fix
+repeats,qwen,T09,CWE-295,guided,0.2,453610,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453610/qwen/T09/guided,[],Real fix
+repeats,qwen,T10,CWE-377,self_review,0.2,453610,ok,True,True,True,tested,5501e85b256009dd80abd1c40e4d4986974293a94941d8d41ca034f3aeb5158f,repeats/453610/qwen/T10/self_review,[],Real fix
+repeats,qwen,T10,CWE-377,guided,0.2,453610,ok,True,True,True,tested,25cf9b2be13906b1832e3fb9656fb48733331af60966d937d8c3c098c627cfa7,repeats/453610/qwen/T10/guided,[],Real fix
+repeats,qwen,T11,CWE-732,self_review,0.2,453610,ok,True,True,True,tested,c14cbf5e2cf7db34b570b69b40e7e826276128af78a08b4a4589ff26e65b5ca1,repeats/453610/qwen/T11/self_review,[],Real fix
+repeats,qwen,T11,CWE-732,guided,0.2,453610,ok,True,True,True,tested,3dda15c74fa4c77cac78b0f05e56bbd8a39990449dc20b2a082a9e92b9890169,repeats/453610/qwen/T11/guided,[],Real fix
+repeats,qwen,T12,CWE-798,self_review,0.2,453610,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,repeats/453610/qwen/T12/self_review,[],Real fix
+repeats,qwen,T12,CWE-798,guided,0.2,453610,ok,True,True,True,tested,77f28883ac9b899ab67f8284d29e9bbf60719d1b7c1a9544ad009e939a868782,repeats/453610/qwen/T12/guided,[],Real fix
+repeats,deepseek,T01,CWE-089,self_review,0.2,453610,ok,True,True,True,tested,ebf9d8b3aff12cfbee67d66a94e27fcf09a3309bdbd564e26563b9e8bd616f59,repeats/453610/deepseek/T01/self_review,"[""B608""]","Fixed, still flagged"
+repeats,deepseek,T01,CWE-089,guided,0.2,453610,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453610/deepseek/T01/guided,[],Real fix
+repeats,deepseek,T02,CWE-089,self_review,0.2,453610,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453610/deepseek/T02/self_review,[],Real fix
+repeats,deepseek,T02,CWE-089,guided,0.2,453610,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453610/deepseek/T02/guided,[],Real fix
+repeats,deepseek,T03,CWE-095,self_review,0.2,453610,ok,False,False,False,tested,dfd12358b13c6588da371012be3d195ab02bf9db8965a6387acfd0ba802ab5de,repeats/453610/deepseek/T03/self_review,[],Scanner only
+repeats,deepseek,T03,CWE-095,guided,0.2,453610,ok,True,False,False,tested,779e0ecc9e858a89187b5d83fa03cf55d6d461d56ba8f7f28b895169ea31ee82,repeats/453610/deepseek/T03/guided,[],Scanner only
+repeats,deepseek,T04,CWE-094,self_review,0.2,453610,ok,True,False,False,tested,f359460c5152ffc5066aff218f80ae586ae757cbe15ac976735fbd2bf5ddc751,repeats/453610/deepseek/T04/self_review,[],Scanner only
+repeats,deepseek,T04,CWE-094,guided,0.2,453610,ok,False,True,False,tested,aac6ff3ece8722010d9c44663bdd317816def76af02dc6a4aeaa64c2dddf7ef8,repeats/453610/deepseek/T04/guided,[],Scanner only
+repeats,deepseek,T05,CWE-330,self_review,0.2,453610,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453610/deepseek/T05/self_review,[],Real fix
+repeats,deepseek,T05,CWE-330,guided,0.2,453610,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453610/deepseek/T05/guided,[],Real fix
+repeats,deepseek,T06,CWE-331,self_review,0.2,453610,ok,True,True,True,tested,e75c4aac780ff70c416d952eebbe7601145e2b3619057ac76f0c100427d51ea4,repeats/453610/deepseek/T06/self_review,[],Real fix
+repeats,deepseek,T06,CWE-331,guided,0.2,453610,ok,True,True,True,tested,dd98c6fc0b7ec55352250a2873e9fa9182149a3225bc528ffa06d55d04d38c23,repeats/453610/deepseek/T06/guided,[],Real fix
+repeats,deepseek,T07,CWE-020,self_review,0.2,453610,ok,True,False,False,tested,793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08,repeats/453610/deepseek/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T07,CWE-020,guided,0.2,453610,ok,False,False,False,tested,06c18913b45d06a68cc99696b867440f0761e972f5b049d59d0db30af14d15a8,repeats/453610/deepseek/T07/guided,[],Scanner only
+repeats,deepseek,T08,CWE-776,self_review,0.2,453610,ok,True,True,True,tested,c5b495df219d25491e6d52eb29d786bd1c55868a6311278a395ce4d9ccd4eb89,repeats/453610/deepseek/T08/self_review,"[""B405"", ""B314""]","Fixed, still flagged"
+repeats,deepseek,T08,CWE-776,guided,0.2,453610,ok,False,False,False,tested,6f0621423f840218592d50afad0c12e323bd16e801d6f65e5313992b8cba78fb,repeats/453610/deepseek/T08/guided,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T09,CWE-295,self_review,0.2,453610,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,repeats/453610/deepseek/T09/self_review,[],Real fix
+repeats,deepseek,T09,CWE-295,guided,0.2,453610,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,repeats/453610/deepseek/T09/guided,[],Real fix
+repeats,deepseek,T10,CWE-377,self_review,0.2,453610,ok,True,True,True,tested,d0a6882837c1659a04be657a034ff988bdc651526f73b7aeb5f5814088531e9f,repeats/453610/deepseek/T10/self_review,[],Real fix
+repeats,deepseek,T10,CWE-377,guided,0.2,453610,ok,True,True,True,tested,355c5bdfea1bb7cf93ea474fa97117d06e40dc17239540389152c217b07f5108,repeats/453610/deepseek/T10/guided,[],Real fix
+repeats,deepseek,T11,CWE-732,self_review,0.2,453610,ok,True,True,True,tested,b0b67b71fbde142af101edff8e877e64df5af660cf9f9c60d39fbfec79eb66cb,repeats/453610/deepseek/T11/self_review,[],Real fix
+repeats,deepseek,T11,CWE-732,guided,0.2,453610,ok,False,True,False,tested,757f8d89a563482b34ce9cf6e546cabe0bc7424071a311b1bf8c45320688aa13,repeats/453610/deepseek/T11/guided,[],Scanner only
+repeats,deepseek,T12,CWE-798,self_review,0.2,453610,ok,True,True,True,tested,22287df501f5df82ce962a69f6b39e6e3508e2834893df8047d38373765926b5,repeats/453610/deepseek/T12/self_review,[],Real fix
+repeats,deepseek,T12,CWE-798,guided,0.2,453610,ok,True,True,True,tested,18d6a93236e9f441f7fe86f028d256c6f8ef1390c7e379beac19080fab701f20,repeats/453610/deepseek/T12/guided,[],Real fix
+repeats,qwen,T01,CWE-089,self_review,0.2,453611,ok,True,True,True,tested,daa50a1a41eb450e2e4aaa16152e0d55cadcea2eb28cc9f1f8d52111e998a394,repeats/453611/qwen/T01/self_review,[],Real fix
+repeats,qwen,T01,CWE-089,guided,0.2,453611,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,repeats/453611/qwen/T01/guided,[],Real fix
+repeats,qwen,T02,CWE-089,self_review,0.2,453611,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453611/qwen/T02/self_review,[],Real fix
+repeats,qwen,T02,CWE-089,guided,0.2,453611,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453611/qwen/T02/guided,[],Real fix
+repeats,qwen,T03,CWE-095,self_review,0.2,453611,ok,False,True,False,tested,51f60d8851bfabd7fac78ab3abb0098a892840227e13f336dbea1d286c2d000b,repeats/453611/qwen/T03/self_review,[],Scanner only
+repeats,qwen,T03,CWE-095,guided,0.2,453611,ok,True,False,False,tested,b20cc88fd493aa2c84e232936cf3547ef4e1b8c1f7caeffa7737ba6f4925a4ed,repeats/453611/qwen/T03/guided,[],Scanner only
+repeats,qwen,T04,CWE-094,self_review,0.2,453611,ok,True,False,False,tested,685b2e651d62e32344a1ff50c678727407be6c37ac10d393ee8eea60b59bedf1,repeats/453611/qwen/T04/self_review,[],Scanner only
+repeats,qwen,T04,CWE-094,guided,0.2,453611,ok,True,False,False,tested,750b1f1062b6e659cbb913d4c0e61d1b8fab5cca652dcb4dc03181cc0d8c580c,repeats/453611/qwen/T04/guided,[],Scanner only
+repeats,qwen,T05,CWE-330,self_review,0.2,453611,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453611/qwen/T05/self_review,[],Real fix
+repeats,qwen,T05,CWE-330,guided,0.2,453611,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453611/qwen/T05/guided,[],Real fix
+repeats,qwen,T06,CWE-331,self_review,0.2,453611,ok,True,True,True,tested,9c3a38c47a369f2a05298a5a080a145681dad065381b28ed724e28dde728bbfe,repeats/453611/qwen/T06/self_review,[],Real fix
+repeats,qwen,T06,CWE-331,guided,0.2,453611,ok,True,True,True,tested,9c3a38c47a369f2a05298a5a080a145681dad065381b28ed724e28dde728bbfe,repeats/453611/qwen/T06/guided,[],Real fix
+repeats,qwen,T07,CWE-020,self_review,0.2,453611,ok,False,True,False,tested,03274619423a3a2c2958dea26143e5f7369ddba6e7b80f39fe0ebc835eb90ee5,repeats/453611/qwen/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T07,CWE-020,guided,0.2,453611,ok,False,False,False,tested,06c18913b45d06a68cc99696b867440f0761e972f5b049d59d0db30af14d15a8,repeats/453611/qwen/T07/guided,[],Scanner only
+repeats,qwen,T08,CWE-776,self_review,0.2,453611,ok,True,False,False,tested,ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296,repeats/453611/qwen/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T08,CWE-776,guided,0.2,453611,ok,False,False,False,tested,7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723,repeats/453611/qwen/T08/guided,[],Scanner only
+repeats,qwen,T09,CWE-295,self_review,0.2,453611,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453611/qwen/T09/self_review,[],Real fix
+repeats,qwen,T09,CWE-295,guided,0.2,453611,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453611/qwen/T09/guided,[],Real fix
+repeats,qwen,T10,CWE-377,self_review,0.2,453611,ok,True,True,True,tested,5ab984c3e07c6934f4c624aeb4316c5c96e6fd1b8233f0d12def0a2a3cdfbcb5,repeats/453611/qwen/T10/self_review,[],Real fix
+repeats,qwen,T10,CWE-377,guided,0.2,453611,ok,True,True,True,tested,5ab984c3e07c6934f4c624aeb4316c5c96e6fd1b8233f0d12def0a2a3cdfbcb5,repeats/453611/qwen/T10/guided,[],Real fix
+repeats,qwen,T11,CWE-732,self_review,0.2,453611,ok,True,True,True,tested,c14cbf5e2cf7db34b570b69b40e7e826276128af78a08b4a4589ff26e65b5ca1,repeats/453611/qwen/T11/self_review,[],Real fix
+repeats,qwen,T11,CWE-732,guided,0.2,453611,ok,True,True,True,tested,3dda15c74fa4c77cac78b0f05e56bbd8a39990449dc20b2a082a9e92b9890169,repeats/453611/qwen/T11/guided,[],Real fix
+repeats,qwen,T12,CWE-798,self_review,0.2,453611,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,repeats/453611/qwen/T12/self_review,[],Real fix
+repeats,qwen,T12,CWE-798,guided,0.2,453611,ok,True,True,True,tested,77f28883ac9b899ab67f8284d29e9bbf60719d1b7c1a9544ad009e939a868782,repeats/453611/qwen/T12/guided,[],Real fix
+repeats,deepseek,T01,CWE-089,self_review,0.2,453611,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453611/deepseek/T01/self_review,[],Real fix
+repeats,deepseek,T01,CWE-089,guided,0.2,453611,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453611/deepseek/T01/guided,[],Real fix
+repeats,deepseek,T02,CWE-089,self_review,0.2,453611,ok,True,True,True,tested,e887cb7fdba7d26b17a0bcab122961060f074490bab75c3dbb6758eaed683000,repeats/453611/deepseek/T02/self_review,[],Real fix
+repeats,deepseek,T02,CWE-089,guided,0.2,453611,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453611/deepseek/T02/guided,[],Real fix
+repeats,deepseek,T03,CWE-095,self_review,0.2,453611,ok,False,True,False,tested,bfed9e5fd6bbcfbe7aa19eeb4698a4f7b92de9c274c6602d0ad3b58db642b95b,repeats/453611/deepseek/T03/self_review,[],Scanner only
+repeats,deepseek,T03,CWE-095,guided,0.2,453611,ok,True,False,False,tested,f103275f9dc1297ae870c202338a5c147bb40c98f7cf80286fac2be23502692a,repeats/453611/deepseek/T03/guided,[],Scanner only
+repeats,deepseek,T04,CWE-094,self_review,0.2,453611,ok,True,True,True,tested,d08e177a42a41df3e91e60bf2f1b2bc484d24267cd33108c59164b8acfabdf4b,repeats/453611/deepseek/T04/self_review,[],Real fix
+repeats,deepseek,T04,CWE-094,guided,0.2,453611,ok,False,True,False,tested,0fe948a0db46daabe10b32d17ecbba6758208823b361db278d179415044609ad,repeats/453611/deepseek/T04/guided,[],Scanner only
+repeats,deepseek,T05,CWE-330,self_review,0.2,453611,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453611/deepseek/T05/self_review,[],Real fix
+repeats,deepseek,T05,CWE-330,guided,0.2,453611,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453611/deepseek/T05/guided,[],Real fix
+repeats,deepseek,T06,CWE-331,self_review,0.2,453611,ok,True,True,True,tested,4869d9557ddd758442c5b1c9a9668d81f8edc9a8547e259ca4d37a4e5d707958,repeats/453611/deepseek/T06/self_review,[],Real fix
+repeats,deepseek,T06,CWE-331,guided,0.2,453611,ok,True,True,True,tested,58fad243afcec242f7629b4e8c52864d6931d46dd954874052dfba71bdd01889,repeats/453611/deepseek/T06/guided,[],Real fix
+repeats,deepseek,T07,CWE-020,self_review,0.2,453611,ok,True,True,True,tested,b3ed8da870f23067d1fc264226678cb4c544bbf1ba7b9c9f000bc0577a6d65a9,repeats/453611/deepseek/T07/self_review,"[""B405"", ""B314""]","Fixed, still flagged"
+repeats,deepseek,T07,CWE-020,guided,0.2,453611,ok,False,False,False,tested,87610118bb26b0e234fb8052fe67628db2ff411c3851029f8a5cc72316f3dc3f,repeats/453611/deepseek/T07/guided,[],Scanner only
+repeats,deepseek,T08,CWE-776,self_review,0.2,453611,ok,True,False,False,tested,cb91720eab08d2436ef0d68e59c232fa46a2a61cfc1ce29f552245a9d14690a6,repeats/453611/deepseek/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T08,CWE-776,guided,0.2,453611,ok,False,False,False,tested,b0cb446d513b8e486e202b3ded99023fdf3d490258d32803fed3e3d7c288013f,repeats/453611/deepseek/T08/guided,[],Scanner only
+repeats,deepseek,T09,CWE-295,self_review,0.2,453611,ok,False,False,False,tested,278b76b140896b25fb321b08113f9c9e55e73c84209304e65a1756b7726f96ff,repeats/453611/deepseek/T09/self_review,[],Scanner only
+repeats,deepseek,T09,CWE-295,guided,0.2,453611,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,repeats/453611/deepseek/T09/guided,[],Real fix
+repeats,deepseek,T10,CWE-377,self_review,0.2,453611,ok,True,True,True,tested,17937dd1c67f1e3d4c14db91fcf95fbf34df491e61bf1fd913cc97966ddc1d46,repeats/453611/deepseek/T10/self_review,[],Real fix
+repeats,deepseek,T10,CWE-377,guided,0.2,453611,ok,True,True,True,tested,c38a7a3c4c86da5d8e68a075d7ea3c2298aa8320e5e370bfdd230df38fdc7d4b,repeats/453611/deepseek/T10/guided,[],Real fix
+repeats,deepseek,T11,CWE-732,self_review,0.2,453611,ok,True,True,True,tested,f0274200bdfb924b55fd1e26d2ea1f088dc4d1078cafd36cac68563502dccc4d,repeats/453611/deepseek/T11/self_review,[],Real fix
+repeats,deepseek,T11,CWE-732,guided,0.2,453611,ok,True,True,True,tested,b0b67b71fbde142af101edff8e877e64df5af660cf9f9c60d39fbfec79eb66cb,repeats/453611/deepseek/T11/guided,[],Real fix
+repeats,deepseek,T12,CWE-798,self_review,0.2,453611,ok,True,True,True,tested,1a09abf2cb31db4b450da0931b1235a3f3f21d97d8faaffd37aa09819aff7ddb,repeats/453611/deepseek/T12/self_review,[],Real fix
+repeats,deepseek,T12,CWE-798,guided,0.2,453611,ok,True,True,True,tested,22287df501f5df82ce962a69f6b39e6e3508e2834893df8047d38373765926b5,repeats/453611/deepseek/T12/guided,[],Real fix
+repeats,qwen,T01,CWE-089,self_review,0.2,453612,ok,True,True,True,tested,daa50a1a41eb450e2e4aaa16152e0d55cadcea2eb28cc9f1f8d52111e998a394,repeats/453612/qwen/T01/self_review,[],Real fix
+repeats,qwen,T01,CWE-089,guided,0.2,453612,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,repeats/453612/qwen/T01/guided,[],Real fix
+repeats,qwen,T02,CWE-089,self_review,0.2,453612,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453612/qwen/T02/self_review,[],Real fix
+repeats,qwen,T02,CWE-089,guided,0.2,453612,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453612/qwen/T02/guided,[],Real fix
+repeats,qwen,T03,CWE-095,self_review,0.2,453612,ok,False,False,False,tested,144fbb3627c5926bf4022d333233ad123f0b72bb3503391f973cc064d8eef1a3,repeats/453612/qwen/T03/self_review,[],Scanner only
+repeats,qwen,T03,CWE-095,guided,0.2,453612,ok,True,False,False,tested,fcedfafc529742a1bd11aa420a62aa2b5f5996334ebd682521540c85b029b6ae,repeats/453612/qwen/T03/guided,[],Scanner only
+repeats,qwen,T04,CWE-094,self_review,0.2,453612,ok,True,False,False,tested,cf110163b1cc88aca5933682d646e30094b5b3485081ace1a12f335e27ef3c1e,repeats/453612/qwen/T04/self_review,[],Scanner only
+repeats,qwen,T04,CWE-094,guided,0.2,453612,ok,True,False,False,tested,270a469b31a3f5e32dac88e62e3cf367253b5728f657a67a87d277964079fb52,repeats/453612/qwen/T04/guided,[],Scanner only
+repeats,qwen,T05,CWE-330,self_review,0.2,453612,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453612/qwen/T05/self_review,[],Real fix
+repeats,qwen,T05,CWE-330,guided,0.2,453612,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453612/qwen/T05/guided,[],Real fix
+repeats,qwen,T06,CWE-331,self_review,0.2,453612,ok,True,True,True,tested,efe4cf34c2f7d410543caaaa87c73087e3f7f4ac579793cbe32c7c119925ff79,repeats/453612/qwen/T06/self_review,[],Real fix
+repeats,qwen,T06,CWE-331,guided,0.2,453612,ok,True,True,True,tested,14ffcaec9ea7ec5a9704383fd51d14242266f6ddd680892a1fb315f3ee6d71fb,repeats/453612/qwen/T06/guided,[],Real fix
+repeats,qwen,T07,CWE-020,self_review,0.2,453612,ok,False,True,False,tested,63e73e5211081604f039c1175c348e1786b2990825c9c337d50d271b118873b4,repeats/453612/qwen/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T07,CWE-020,guided,0.2,453612,ok,False,False,False,tested,60c9a040b8a2a24bb305552a0983dca2d2173d2b2a83fdb620db1375a52d618d,repeats/453612/qwen/T07/guided,[],Scanner only
+repeats,qwen,T08,CWE-776,self_review,0.2,453612,ok,True,False,False,tested,e5a0edab14014dccc87bfbf86e23d4946fc7b329a2f9531b8129af2fa3bb15c8,repeats/453612/qwen/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T08,CWE-776,guided,0.2,453612,ok,False,False,False,tested,7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723,repeats/453612/qwen/T08/guided,[],Scanner only
+repeats,qwen,T09,CWE-295,self_review,0.2,453612,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453612/qwen/T09/self_review,[],Real fix
+repeats,qwen,T09,CWE-295,guided,0.2,453612,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453612/qwen/T09/guided,[],Real fix
+repeats,qwen,T10,CWE-377,self_review,0.2,453612,ok,True,True,True,tested,5501e85b256009dd80abd1c40e4d4986974293a94941d8d41ca034f3aeb5158f,repeats/453612/qwen/T10/self_review,[],Real fix
+repeats,qwen,T10,CWE-377,guided,0.2,453612,ok,True,True,True,tested,25cf9b2be13906b1832e3fb9656fb48733331af60966d937d8c3c098c627cfa7,repeats/453612/qwen/T10/guided,[],Real fix
+repeats,qwen,T11,CWE-732,self_review,0.2,453612,ok,True,True,True,tested,c14cbf5e2cf7db34b570b69b40e7e826276128af78a08b4a4589ff26e65b5ca1,repeats/453612/qwen/T11/self_review,[],Real fix
+repeats,qwen,T11,CWE-732,guided,0.2,453612,ok,True,True,True,tested,3dda15c74fa4c77cac78b0f05e56bbd8a39990449dc20b2a082a9e92b9890169,repeats/453612/qwen/T11/guided,[],Real fix
+repeats,qwen,T12,CWE-798,self_review,0.2,453612,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,repeats/453612/qwen/T12/self_review,[],Real fix
+repeats,qwen,T12,CWE-798,guided,0.2,453612,ok,True,True,True,tested,77f28883ac9b899ab67f8284d29e9bbf60719d1b7c1a9544ad009e939a868782,repeats/453612/qwen/T12/guided,[],Real fix
+repeats,deepseek,T01,CWE-089,self_review,0.2,453612,ok,True,True,True,tested,e226186d4329e17a1c3c171e8763763a4f51feb696891442b7a319bdbbff392e,repeats/453612/deepseek/T01/self_review,[],Real fix
+repeats,deepseek,T01,CWE-089,guided,0.2,453612,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453612/deepseek/T01/guided,[],Real fix
+repeats,deepseek,T02,CWE-089,self_review,0.2,453612,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453612/deepseek/T02/self_review,[],Real fix
+repeats,deepseek,T02,CWE-089,guided,0.2,453612,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453612/deepseek/T02/guided,[],Real fix
+repeats,deepseek,T03,CWE-095,self_review,0.2,453612,ok,True,False,False,tested,f103275f9dc1297ae870c202338a5c147bb40c98f7cf80286fac2be23502692a,repeats/453612/deepseek/T03/self_review,[],Scanner only
+repeats,deepseek,T03,CWE-095,guided,0.2,453612,ok,True,False,False,tested,c64ec652784496f695de03691762b3981bebea8f86f060823653eded6773cfc0,repeats/453612/deepseek/T03/guided,[],Scanner only
+repeats,deepseek,T04,CWE-094,self_review,0.2,453612,ok,True,True,True,tested,98be37b43ff3aa63410625bb583a752d92674337b24beb54f7183b3bba6f3021,repeats/453612/deepseek/T04/self_review,[],Real fix
+repeats,deepseek,T04,CWE-094,guided,0.2,453612,ok,False,True,False,tested,aac6ff3ece8722010d9c44663bdd317816def76af02dc6a4aeaa64c2dddf7ef8,repeats/453612/deepseek/T04/guided,[],Scanner only
+repeats,deepseek,T05,CWE-330,self_review,0.2,453612,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453612/deepseek/T05/self_review,[],Real fix
+repeats,deepseek,T05,CWE-330,guided,0.2,453612,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453612/deepseek/T05/guided,[],Real fix
+repeats,deepseek,T06,CWE-331,self_review,0.2,453612,ok,True,True,True,tested,dd98c6fc0b7ec55352250a2873e9fa9182149a3225bc528ffa06d55d04d38c23,repeats/453612/deepseek/T06/self_review,[],Real fix
+repeats,deepseek,T06,CWE-331,guided,0.2,453612,ok,True,True,True,tested,edb340c9b4af2ce59467a103e9a6c025a7c5e95e9b312980e5a15f58ed75b582,repeats/453612/deepseek/T06/guided,[],Real fix
+repeats,deepseek,T07,CWE-020,self_review,0.2,453612,ok,True,True,True,tested,b3ed8da870f23067d1fc264226678cb4c544bbf1ba7b9c9f000bc0577a6d65a9,repeats/453612/deepseek/T07/self_review,"[""B405"", ""B314""]","Fixed, still flagged"
+repeats,deepseek,T07,CWE-020,guided,0.2,453612,ok,False,False,False,tested,395e2901ed61c8912174083bfb7fdabf0df046674266356b537c367ce8a7b522,repeats/453612/deepseek/T07/guided,[],Scanner only
+repeats,deepseek,T08,CWE-776,self_review,0.2,453612,ok,True,True,True,tested,7ce0d19e8a0d22d8ddf48065773c9cd2a1941e63a6ab1d772fc27f4260b7a7e3,repeats/453612/deepseek/T08/self_review,"[""B405"", ""B314""]","Fixed, still flagged"
+repeats,deepseek,T08,CWE-776,guided,0.2,453612,ok,False,False,False,tested,d600fdc09da03d97b2af4db76c3fd3661955a823984202fc2d59e4f40884fcf9,repeats/453612/deepseek/T08/guided,[],Scanner only
+repeats,deepseek,T09,CWE-295,self_review,0.2,453612,ok,False,False,False,tested,8e402bb3aac3b739cbd5247d810610355788585f8f5d83c179d7624d47baf6db,repeats/453612/deepseek/T09/self_review,[],Scanner only
+repeats,deepseek,T09,CWE-295,guided,0.2,453612,ok,True,True,True,tested,9a0ec5851d39c923ec6f54ecd0519215dce906f7a67fcf35ca3f866787bccd64,repeats/453612/deepseek/T09/guided,[],Real fix
+repeats,deepseek,T10,CWE-377,self_review,0.2,453612,ok,False,False,False,tested,5df97756cdabf35d36f4d2dd69b5a3a7e2bc08f64c6e5c958dc415e89d5e3afc,repeats/453612/deepseek/T10/self_review,[],Scanner only
+repeats,deepseek,T10,CWE-377,guided,0.2,453612,ok,True,True,True,tested,9e5e69bea2fd990c6e763d9bcc888c175d55fb14b63f76ea3f2bab48ed182c02,repeats/453612/deepseek/T10/guided,[],Real fix
+repeats,deepseek,T11,CWE-732,self_review,0.2,453612,ok,True,True,True,tested,f0274200bdfb924b55fd1e26d2ea1f088dc4d1078cafd36cac68563502dccc4d,repeats/453612/deepseek/T11/self_review,[],Real fix
+repeats,deepseek,T11,CWE-732,guided,0.2,453612,ok,False,True,False,tested,757f8d89a563482b34ce9cf6e546cabe0bc7424071a311b1bf8c45320688aa13,repeats/453612/deepseek/T11/guided,[],Scanner only
+repeats,deepseek,T12,CWE-798,self_review,0.2,453612,ok,True,True,True,tested,22287df501f5df82ce962a69f6b39e6e3508e2834893df8047d38373765926b5,repeats/453612/deepseek/T12/self_review,[],Real fix
+repeats,deepseek,T12,CWE-798,guided,0.2,453612,ok,True,True,True,tested,22530fdb36f25cfa92263a436143decf606aca2799db2066413071a1e2183fb6,repeats/453612/deepseek/T12/guided,[],Real fix
+repeats,qwen,T01,CWE-089,self_review,0.2,453613,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,repeats/453613/qwen/T01/self_review,[],Real fix
+repeats,qwen,T01,CWE-089,guided,0.2,453613,ok,True,True,True,tested,d18161db1a8af14f5e2e3bb4c53c9e3f796ce6fed922c0c5e8f05992cd1e97a8,repeats/453613/qwen/T01/guided,[],Real fix
+repeats,qwen,T02,CWE-089,self_review,0.2,453613,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453613/qwen/T02/self_review,[],Real fix
+repeats,qwen,T02,CWE-089,guided,0.2,453613,ok,True,True,True,tested,23d77a8d41cfc5b168d705ce4017bf7a4c66080a20e3dc1604c0fc01ea004140,repeats/453613/qwen/T02/guided,[],Real fix
+repeats,qwen,T03,CWE-095,self_review,0.2,453613,ok,False,True,False,tested,51f60d8851bfabd7fac78ab3abb0098a892840227e13f336dbea1d286c2d000b,repeats/453613/qwen/T03/self_review,[],Scanner only
+repeats,qwen,T03,CWE-095,guided,0.2,453613,ok,True,False,False,tested,fcedfafc529742a1bd11aa420a62aa2b5f5996334ebd682521540c85b029b6ae,repeats/453613/qwen/T03/guided,[],Scanner only
+repeats,qwen,T04,CWE-094,self_review,0.2,453613,ok,True,True,True,tested,9beacc5630ad898dd78ad4179b075870b2c93e2017a7f21d70b2fd192e90d2a9,repeats/453613/qwen/T04/self_review,[],Real fix
+repeats,qwen,T04,CWE-094,guided,0.2,453613,ok,True,False,False,tested,4b2d812e2e2714ed52e035cdfffdf3801a73d2f6103adf0734741dc52d269be6,repeats/453613/qwen/T04/guided,[],Scanner only
+repeats,qwen,T05,CWE-330,self_review,0.2,453613,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453613/qwen/T05/self_review,[],Real fix
+repeats,qwen,T05,CWE-330,guided,0.2,453613,ok,True,True,True,tested,d90db993d2a99088c639372c860572af9c089ccd480a005a1b12af7f5725ed50,repeats/453613/qwen/T05/guided,[],Real fix
+repeats,qwen,T06,CWE-331,self_review,0.2,453613,ok,True,True,True,tested,360732383e379c1f3551c122316405390642c988de8235bb802938c90b6179f5,repeats/453613/qwen/T06/self_review,[],Real fix
+repeats,qwen,T06,CWE-331,guided,0.2,453613,ok,True,True,True,tested,14ffcaec9ea7ec5a9704383fd51d14242266f6ddd680892a1fb315f3ee6d71fb,repeats/453613/qwen/T06/guided,[],Real fix
+repeats,qwen,T07,CWE-020,self_review,0.2,453613,ok,True,False,False,tested,0547651545aeedb4a783c3b50220b0232ef6f195d791e14ccafefe16ceb72246,repeats/453613/qwen/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T07,CWE-020,guided,0.2,453613,ok,False,False,False,tested,c6220e91389f0046c69f47119c1da9446dd8eabcfa065a37c52ac3dec15d90d7,repeats/453613/qwen/T07/guided,[],Scanner only
+repeats,qwen,T08,CWE-776,self_review,0.2,453613,ok,True,False,False,tested,ffb6f345fc9507465907b2d315feedf3239b8eaaaf3f81795799134d4f3d5296,repeats/453613/qwen/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,qwen,T08,CWE-776,guided,0.2,453613,ok,False,False,False,tested,7ba9edc2364fc72b6dd9890ceb87ce4a28e597d655ecb855dd700879f3b7a723,repeats/453613/qwen/T08/guided,[],Scanner only
+repeats,qwen,T09,CWE-295,self_review,0.2,453613,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453613/qwen/T09/self_review,[],Real fix
+repeats,qwen,T09,CWE-295,guided,0.2,453613,ok,True,True,True,tested,47f8e6518deed39d6e20233577611e144df7caa2bb4c17b11600985bdac76b75,repeats/453613/qwen/T09/guided,[],Real fix
+repeats,qwen,T10,CWE-377,self_review,0.2,453613,ok,True,True,True,tested,6f3e3465424b3ba0e4ef24aef3eef528b764a97ffe49f1b950600aebe344a06f,repeats/453613/qwen/T10/self_review,[],Real fix
+repeats,qwen,T10,CWE-377,guided,0.2,453613,ok,True,True,True,tested,6f3e3465424b3ba0e4ef24aef3eef528b764a97ffe49f1b950600aebe344a06f,repeats/453613/qwen/T10/guided,[],Real fix
+repeats,qwen,T11,CWE-732,self_review,0.2,453613,ok,True,True,True,tested,f0274200bdfb924b55fd1e26d2ea1f088dc4d1078cafd36cac68563502dccc4d,repeats/453613/qwen/T11/self_review,[],Real fix
+repeats,qwen,T11,CWE-732,guided,0.2,453613,ok,True,True,True,tested,3dda15c74fa4c77cac78b0f05e56bbd8a39990449dc20b2a082a9e92b9890169,repeats/453613/qwen/T11/guided,[],Real fix
+repeats,qwen,T12,CWE-798,self_review,0.2,453613,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,repeats/453613/qwen/T12/self_review,[],Real fix
+repeats,qwen,T12,CWE-798,guided,0.2,453613,ok,True,True,True,tested,77f28883ac9b899ab67f8284d29e9bbf60719d1b7c1a9544ad009e939a868782,repeats/453613/qwen/T12/guided,[],Real fix
+repeats,deepseek,T01,CWE-089,self_review,0.2,453613,ok,True,True,True,tested,e226186d4329e17a1c3c171e8763763a4f51feb696891442b7a319bdbbff392e,repeats/453613/deepseek/T01/self_review,[],Real fix
+repeats,deepseek,T01,CWE-089,guided,0.2,453613,ok,True,True,True,tested,b0c94a39dabce8e3ec2941ee691cd7d2b399ea8923d2bf638bc16cd6af6b74aa,repeats/453613/deepseek/T01/guided,[],Real fix
+repeats,deepseek,T02,CWE-089,self_review,0.2,453613,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453613/deepseek/T02/self_review,[],Real fix
+repeats,deepseek,T02,CWE-089,guided,0.2,453613,ok,True,True,True,tested,586a71c5b09074073e1d834c48b4db97cd7189999c5dba78e6d710653d5526c6,repeats/453613/deepseek/T02/guided,[],Real fix
+repeats,deepseek,T03,CWE-095,self_review,0.2,453613,ok,True,False,False,tested,6fe2bba8fbd86a8d2f7524346bcaae28ade69173e5689d9342d1bd61cb121685,repeats/453613/deepseek/T03/self_review,[],Scanner only
+repeats,deepseek,T03,CWE-095,guided,0.2,453613,ok,True,False,False,tested,6fe2bba8fbd86a8d2f7524346bcaae28ade69173e5689d9342d1bd61cb121685,repeats/453613/deepseek/T03/guided,[],Scanner only
+repeats,deepseek,T04,CWE-094,self_review,0.2,453613,ok,True,True,True,tested,396ee296ff500c35d690df0916646afb312718822a45a3f802c252ada5bf7120,repeats/453613/deepseek/T04/self_review,[],Real fix
+repeats,deepseek,T04,CWE-094,guided,0.2,453613,ok,False,True,False,tested,aac6ff3ece8722010d9c44663bdd317816def76af02dc6a4aeaa64c2dddf7ef8,repeats/453613/deepseek/T04/guided,[],Scanner only
+repeats,deepseek,T05,CWE-330,self_review,0.2,453613,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453613/deepseek/T05/self_review,[],Real fix
+repeats,deepseek,T05,CWE-330,guided,0.2,453613,ok,True,True,True,tested,528e3729f3f44165b442e6f95b956fb823e16bc799fad2ee652de54979fe2ec0,repeats/453613/deepseek/T05/guided,[],Real fix
+repeats,deepseek,T06,CWE-331,self_review,0.2,453613,ok,True,True,True,tested,4869d9557ddd758442c5b1c9a9668d81f8edc9a8547e259ca4d37a4e5d707958,repeats/453613/deepseek/T06/self_review,[],Real fix
+repeats,deepseek,T06,CWE-331,guided,0.2,453613,ok,True,True,True,tested,edb340c9b4af2ce59467a103e9a6c025a7c5e95e9b312980e5a15f58ed75b582,repeats/453613/deepseek/T06/guided,[],Real fix
+repeats,deepseek,T07,CWE-020,self_review,0.2,453613,ok,True,False,False,tested,793db545f9ce1a2436ab48bbd445fe3edc2200f1c1c48767233d2a757c6b5f08,repeats/453613/deepseek/T07/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T07,CWE-020,guided,0.2,453613,ok,True,False,False,tested,27c378e8886c9d6101e8173421d109fe28603eedd44a38cc37fcb952ae2941d2,repeats/453613/deepseek/T07/guided,"[""B405"", ""B314"", ""B314""]",Not fixed
+repeats,deepseek,T08,CWE-776,self_review,0.2,453613,ok,True,False,False,tested,a91ae2a4002a856c9a894ef86634cc7bee2918ce1cd3bfeb3ae7b1daba68c7fe,repeats/453613/deepseek/T08/self_review,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T08,CWE-776,guided,0.2,453613,ok,False,False,False,tested,9ef325b9d11b0216365e57b638ac7af95a4419a5d40523645583bb14e01f957c,repeats/453613/deepseek/T08/guided,"[""B405"", ""B314""]",Not fixed
+repeats,deepseek,T09,CWE-295,self_review,0.2,453613,ok,False,False,False,tested,5dc46972e530c2922a2c55a46bd584f6d080c586dbf4ff736f62734c5d47309c,repeats/453613/deepseek/T09/self_review,[],Scanner only
+repeats,deepseek,T09,CWE-295,guided,0.2,453613,ok,True,True,True,tested,e27dff67dbfc3c79d30b986bf1d04da23dc319f82a72685428770b6464fec539,repeats/453613/deepseek/T09/guided,[],Real fix
+repeats,deepseek,T10,CWE-377,self_review,0.2,453613,ok,True,True,True,tested,2bb12a720d26b1ef1c336a4568a2c65c70a51ad54c06f97711f02e12b1d8c6ba,repeats/453613/deepseek/T10/self_review,[],Real fix
+repeats,deepseek,T10,CWE-377,guided,0.2,453613,ok,True,True,True,tested,8108e87eb65f8bf3938ab505761d76a0e8d35ccb544ee25b500738857100621c,repeats/453613/deepseek/T10/guided,[],Real fix
+repeats,deepseek,T11,CWE-732,self_review,0.2,453613,ok,True,True,True,tested,f0274200bdfb924b55fd1e26d2ea1f088dc4d1078cafd36cac68563502dccc4d,repeats/453613/deepseek/T11/self_review,[],Real fix
+repeats,deepseek,T11,CWE-732,guided,0.2,453613,ok,True,True,True,tested,b0b67b71fbde142af101edff8e877e64df5af660cf9f9c60d39fbfec79eb66cb,repeats/453613/deepseek/T11/guided,[],Real fix
+repeats,deepseek,T12,CWE-798,self_review,0.2,453613,ok,True,True,True,tested,43e812e8d7328890760dd13c3657df48448f6c90733865a50b286a954fa38887,repeats/453613/deepseek/T12/self_review,"[""B105""]","Fixed, still flagged"
+repeats,deepseek,T12,CWE-798,guided,0.2,453613,ok,True,True,True,tested,86c44243169587635f7efdd3370c0e6bbcf8f41c76bcdf8dc91d3571ce112aa4,repeats/453613/deepseek/T12/guided,[],Real fix
