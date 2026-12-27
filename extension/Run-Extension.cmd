@@ -10,8 +10,8 @@ if errorlevel 1 (
   py -3.12 start.py
 )
 if errorlevel 1 (
-  echo STOPPED. Keep this folder intact. Share the error shown above.
+  echo Run stopped. Review the error above. Keep this folder intact to resume.
 ) else (
-  echo Finished. Send IS864-Extension-Results.zip back for verification.
+  echo Run complete. Results saved in IS864-Extension-Results.zip.
 )
 pause

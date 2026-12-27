@@ -2,14 +2,14 @@
 ## Does scanner feedback improve secure code repair?
 
 **Syed Fakhr Ali · 453608**  
-This is a feasibility run. Its one original verification-code task is excluded from the formal sample. Nothing in this folder is a completed model comparison.
+The pilot checks the local environment on one verification-code task. Both formal experiments exclude the pilot outputs. Use a separate copy of this folder to keep the original pilot record intact.
 
 ### Run on Windows 11
 
 1. Install and open [Ollama for Windows](https://ollama.com/download/windows). Close other loaded AI models to free GPU memory. Keep the laptop plugged in. Allow about 15 GB of free disk space for installation, models and the Python environment.
-2. Extract this ZIP to a short, writable path such as `C:\IS864`. Open the extracted folder containing this file. Keep all files together.
+2. Copy this entire pilot folder to a short, writable path such as `C:\IS864pilot`. Open the copy.
 3. Double-click **Run-M1.cmd** and press **Y**. The command creates an isolated Python 3.12 environment, installs scanner packages and downloads missing models through Ollama. Internet access is needed for setup. The two models total about 8.8 GB. No API key or Docker installation is needed for this milestone.
-4. Look for **M1 PASS**. Share **M1-status.json** from the folder beside this file. Keep the timestamped raw evidence under `local` for later review. Do not execute generated Python files.
+4. Look for **M1 PASS**. Review **M1-status.json** in the pilot folder for the model digests and scanner versions. Keep the timestamped raw evidence under `local` for later review. Do not execute generated Python files.
 
 If the command window is unavailable, run the following from PowerShell inside the extracted folder.
 
@@ -39,7 +39,7 @@ The pilot never imports model replies. A pass confirms the pipeline through stat
 | Uses secrets.choice but always returns six digits | 0 | 0 | Fail | Pass |
 | Reference implementation | 0 | 0 | Pass | Pass |
 
-The format test checks ASCII digits at widths 4, 6 and 8. The narrow source check substitutes two known values for secrets.choice and checks that the output follows six calls at width 6. It demonstrates the distinction between format and source use in these specific controls. It cannot assess randomness quality or all valid implementations. Semgrep uses one local rule for this wiring check. The study needs a broader frozen rule set.
+The format test checks ASCII digits at widths 4, 6 and 8. The narrow source check substitutes two known values for secrets.choice and checks that the output follows six calls at width 6. It demonstrates the distinction between format and source use in these specific controls. It cannot assess randomness quality or all valid implementations. Semgrep uses one local rule for this wiring check. The formal study uses nine fixed rules.
 
 ### If something stops
 
@@ -50,8 +50,8 @@ The format test checks ASCII digits at widths 4, 6 and 8. The narrow source chec
 
 ### Files and verification
 
-- `PROTOCOL.md` sets out the two-day plan, scoring and exclusions.
-- `evidence` contains the development run using Linux, Python 3.12, real scanners and hand-written fixtures. The unit tests substitute fixed replies for the models. Windows and real inference need local verification.
+- `PROTOCOL.md` preserves the original pilot plan, scoring and exclusions. See the [formal method](../docs/METHOD.md) for the completed study.
+- `M1-status.json` records the Windows pilot. The unit tests use fixed replies in place of model inference.
 - `controls`, `checks.py` and `smoke.yml` define the calibration. `pilot.py` runs inference. `start.py` manages the environment.
 - After setup you can rerun the automated tests with `.\.venv\Scripts\python.exe -m unittest -v test_pilot`. No model download is required for those tests.
 

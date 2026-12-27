@@ -13,8 +13,8 @@ if errorlevel 1 (
   py -3.12 start.py --setup
 )
 if errorlevel 1 (
-  echo Keep this window open and share the last error.
+  echo Pilot stopped. Review the last error above.
 ) else (
-  echo Open M1-status.json for the shareable summary.
+  echo Pilot complete. Results saved in M1-status.json.
 )
 pause

@@ -11,6 +11,6 @@ if errorlevel 1 (
 if errorlevel 1 (
   echo STOPPED. Capture the error above. Keep existing files for a restart.
 ) else (
-  echo M3 finished. Share IS864-results.zip.
+  echo M3 complete. Results saved in IS864-results.zip.
 )
 pause
