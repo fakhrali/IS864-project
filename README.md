@@ -2,7 +2,7 @@
 
 **IS-864 · AI in Information Security · Syed Fakhr Ali**
 
-**[Download the two original results archives from release v1.0](https://github.com/fakhrali/IS864-project/releases/tag/v1.0)** · [Replication guide](Replication-Guide.pdf)
+**[Final Project Report (PDF)](docs/IS864-453608-Report.pdf)** · [Replication Guide](Replication-Guide.pdf) · [Original Experimental Results (v1.0)](https://github.com/fakhrali/IS864-project/releases/tag/v1.0)
 
 For a quick check, use Python 3.12 and the two ZIPs below. You can verify the recorded results without Docker, Ollama or a GPU. The LMS source package already includes both archives.
 
